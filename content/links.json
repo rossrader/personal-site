@@ -1,9 +1,16 @@
 {
-  "fetchedAt": "2026-11-28T11:00:03.064Z",
+  "fetchedAt": "2026-11-29T11:00:08.693Z",
   "links": [
     {
+      "id": "v3fr9myw87vjgycytn4lj0gg",
+      "url": "https://arxiv.org/abs/2611.31794",
+      "title": "AGL-SKILL: Coding Harnesses as Agentic Optimizers",
+      "ts": "2026-11-28T08:31:44-05:00",
+      "description": "Frontier models are increasingly used through harnesses as agents, with growing autonomy to do useful work. Agent performance can often be enhanced by the use of skills: reusable workflows, code, and prompts that provide task-related information or guide the behaviour of the model. Skills, being…"
+    },
+    {
       "id": "t4nuv48wd8btikipneygfn2q",
-      "url": "https://share.google/vcohNU8Gn82M2reIp",
+      "url": "https://x.com/PythonDvz/status/2126413501417533452",
       "title": "Dvz | Python Architect (@PythonDvz) on X",
       "ts": "2026-11-28T04:30:24-05:00",
       "description": "40 Claude Code commands split into daily essentials and power moves. Which shortcut do you reach for most?"

@@ -5,12 +5,19 @@
     <link>https://rossrader.ca/links.html</link>
     <description>Links worth keeping, bookmarked as I go</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 09:30:24 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 13:31:44 GMT</lastBuildDate>
     <atom:link href="https://rossrader.ca/links.xml" rel="self" type="application/rss+xml" />
 
     <item>
+      <title>AGL-SKILL: Coding Harnesses as Agentic Optimizers</title>
+      <link>https://arxiv.org/abs/2611.31794</link>
+      <guid isPermaLink="false">v3fr9myw87vjgycytn4lj0gg</guid>
+      <pubDate>Sat, 28 Nov 2026 13:31:44 GMT</pubDate>
+      <description>Frontier models are increasingly used through harnesses as agents, with growing autonomy to do useful work. Agent performance can often be enhanced by the use of skills: reusable workflows, code, and prompts that provide task-related information or guide the behaviour of the model. Skills, being…</description>
+    </item>
+    <item>
       <title>Dvz | Python Architect (@PythonDvz) on X</title>
-      <link>https://share.google/vcohNU8Gn82M2reIp</link>
+      <link>https://x.com/PythonDvz/status/2126413501417533452</link>
       <guid isPermaLink="false">t4nuv48wd8btikipneygfn2q</guid>
       <pubDate>Sat, 28 Nov 2026 09:30:24 GMT</pubDate>
       <description>40 Claude Code commands split into daily essentials and power moves. Which shortcut do you reach for most?</description>
@@ -350,13 +357,6 @@
       <guid isPermaLink="false">nmilscwzvasksb56mh57o4wf</guid>
       <pubDate>Mon, 02 Nov 2026 11:18:48 GMT</pubDate>
       <description>Boris Cherny, the creator of Claude Code, revealed his entire setup. The 6-step framework you can use to actually use Claude Code properly:</description>
-    </item>
-    <item>
-      <title>GitHub - ninjahawk/livenerf: Benchmark for tracking model capability after release.</title>
-      <link>https://github.com/ninjahawk/livenerf</link>
-      <guid isPermaLink="false">c46xx1dtbkg29c856z9l9msi</guid>
-      <pubDate>Mon, 02 Nov 2026 03:11:07 GMT</pubDate>
-      <description>Benchmark for tracking model capability after release. - ninjahawk/livenerf</description>
     </item>
   </channel>
 </rss>
