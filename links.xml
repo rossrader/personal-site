@@ -5,9 +5,16 @@
     <link>https://rossrader.ca/links.html</link>
     <description>Links worth keeping, bookmarked as I go</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 13:31:44 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 20:26:23 GMT</lastBuildDate>
     <atom:link href="https://rossrader.ca/links.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title>Stale Instruction Files Override the Code in Coding Agents: A One-Sentence Fix</title>
+      <link>https://arxiv.org/abs/2610.30571</link>
+      <guid isPermaLink="false">v04r7jycb23nvmd4huvlah6n</guid>
+      <pubDate>Sun, 29 Nov 2026 20:26:23 GMT</pubDate>
+      <description>Purpose: Coding agents follow a project’s instruction file, such as CLAUDE.md or AGENTS.md, even when it disagrees with the existing code and even when they notice the disagreement. We measure this behaviour and test whether one sentence in the user’s own instruction file makes agents follow the…</description>
+    </item>
     <item>
       <title>AGL-SKILL: Coding Harnesses as Agentic Optimizers</title>
       <link>https://arxiv.org/abs/2611.31794</link>
@@ -350,13 +357,6 @@
       <guid isPermaLink="false">q5j0axe8vw68rqiwes99xttt</guid>
       <pubDate>Mon, 02 Nov 2026 20:26:37 GMT</pubDate>
       <description>We find that frontier LLMs are surprisingly good at natively reading and writing neural network weights, well past what we’d expect from humans or conventional algorithms.</description>
-    </item>
-    <item>
-      <title>Miles Deutscher (@milesdeutscher) on X</title>
-      <link>https://x.com/milesdeutscher/status/2116922973961789769</link>
-      <guid isPermaLink="false">nmilscwzvasksb56mh57o4wf</guid>
-      <pubDate>Mon, 02 Nov 2026 11:18:48 GMT</pubDate>
-      <description>Boris Cherny, the creator of Claude Code, revealed his entire setup. The 6-step framework you can use to actually use Claude Code properly:</description>
     </item>
   </channel>
 </rss>

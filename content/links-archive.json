@@ -1,6 +1,13 @@
 {
-  "fetchedAt": "2026-11-29T11:00:08.693Z",
+  "fetchedAt": "2026-11-30T11:00:03.944Z",
   "links": [
+    {
+      "id": "v04r7jycb23nvmd4huvlah6n",
+      "url": "https://arxiv.org/abs/2610.30571",
+      "title": "Stale Instruction Files Override the Code in Coding Agents: A One-Sentence Fix",
+      "ts": "2026-11-29T15:26:23-05:00",
+      "description": "Purpose: Coding agents follow a project’s instruction file, such as CLAUDE.md or AGENTS.md, even when it disagrees with the existing code and even when they notice the disagreement. We measure this behaviour and test whether one sentence in the user’s own instruction file makes agents follow the…"
+    },
     {
       "id": "v3fr9myw87vjgycytn4lj0gg",
       "url": "https://arxiv.org/abs/2611.31794",
