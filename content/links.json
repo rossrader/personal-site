@@ -1,6 +1,20 @@
 {
-  "fetchedAt": "2026-11-30T11:00:03.944Z",
+  "fetchedAt": "2026-12-01T11:00:05.175Z",
   "links": [
+    {
+      "id": "nr3q2kt2knnry1khtqvo1g23",
+      "url": "https://geohot.github.io/blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+      "title": "AI is Now Smarter than Me | the singularity is nearer",
+      "ts": "2026-11-30T23:37:57-05:00",
+      "description": "Astra 6.2 is the first where I saw it exceed me on programming micro, I mean micro in the video game sense, like for a small block of code it often writes a better solution than I would. I had all the models do the first week’s 10-411 assignment, Astra was the only model to fail 0 of the hidden…"
+    },
+    {
+      "id": "u8nd0tjcey2ej4h7elh8vyuo",
+      "url": "https://x.com/emollick/status/2126883401353544080",
+      "title": "Ethan Mollick on X: \"The personal agents from OpenAI, Google, and Anthropic, as good as they are, are not the main projects of the Labs, especially as OpenAI &amp; Anthropic focus on enterprise. Muse seems to be a primary AI product for Meta, and I expect the focus (and cash) will keep it evolving fast.\" / X",
+      "ts": "2026-11-30T15:51:55-05:00",
+      "description": "The personal agents from OpenAI, Google, and Anthropic, as good as they are, are not the main projects of the Labs, especially as OpenAI & Anthropic focus on enterprise. Muse seems to be a primary AI product for Meta, and I expect the focus (and cash) will keep it evolving fast."
+    },
     {
       "id": "v04r7jycb23nvmd4huvlah6n",
       "url": "https://arxiv.org/abs/2610.30571",
@@ -98,41 +112,6 @@
       "title": "Keyless AI Agents on Google Cloud: A Practical Guide to Agent Identity, Auth Manager and Identity-Based VPC Service Controls - DEV Community",
       "ts": "2026-11-24T06:54:23-05:00",
       "description": "How to stop pasting API keys and service account JSON into agents, and give each agent its own…"
-    },
-    {
-      "id": "eoj3sspeu2sleb6cyxs5fijl",
-      "url": "https://instachime.com/blog/next-gen-agent-protocols-governance-interceptions-designing-human-in-the-loop-architecture-for-enterprise-ai",
-      "title": "Agent Governance Interceptions: Routing A2A, AG-UI | InstaChime",
-      "ts": "2026-11-21T08:15:05-05:00",
-      "description": "Intercept A2A delegation stalls, AG-UI state disconnects, X42/AP2 trust checks, and Pydantic AI guardrail trips in real time."
-    },
-    {
-      "id": "baq8s7h2kmzjqxsehn3g1qu3",
-      "url": "https://dev.to/voelkan/hardening-a-public-mcp-server-two-scanners-a-spec-change-and-a-kill-switch-3fnb",
-      "title": "Hardening a public MCP server: two scanners, a spec change and a kill switch - DEV Community",
-      "ts": "2026-11-21T08:10:57-05:00",
-      "description": "Earlier this month I wrote about shipping HireGPS’s remote MCP server with its own OAuth 2.1 server.…"
-    },
-    {
-      "id": "xnopcei0kjv5ez0o8hqn2jzf",
-      "url": "https://dev.to/zmievsa/the-bitter-lesson-ate-your-ai-factory-50bh",
-      "title": "The Bitter Lesson Ate Your AI Factory - DEV Community",
-      "ts": "2026-11-21T06:44:35-05:00",
-      "description": "For every AI workflow we define, the next model makes it useless. What’s worse: most of us keep…"
-    },
-    {
-      "id": "up2obxy3lv0ham6zhafkcny6",
-      "url": "https://every.to/thesis/two-ways-to-win-in-the-post-software-era",
-      "title": "Two Ways to Win in the Post-software Era",
-      "ts": "2026-11-21T06:39:49-05:00",
-      "description": "If you’re funding or starting an AI company in 2025, Rich Sutton’s ‘bitter lesson’ should terrify and guide you"
-    },
-    {
-      "id": "lxplci2youhhl3ov3ug48r9z",
-      "url": "http://www.incompleteideas.net/IncIdeas/BitterLesson.html",
-      "title": "The Bitter Lesson",
-      "ts": "2026-11-21T06:04:18-05:00",
-      "description": null
     }
   ]
 }
