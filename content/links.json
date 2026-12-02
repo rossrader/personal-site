@@ -1,6 +1,34 @@
 {
-  "fetchedAt": "2026-12-01T11:00:05.175Z",
+  "fetchedAt": "2026-12-02T11:00:11.090Z",
   "links": [
+    {
+      "id": "mz3k4wifpo3wso4qno3abrig",
+      "url": "https://x.com/steve_yegge/status/2127977854944288923?a=2jF8t0ZzXegzOdf14wc&s=12",
+      "title": "Steve Yegge (@Steve_Yegge) on X",
+      "ts": "2026-12-02T05:31:46-05:00",
+      "description": "I’ve been working with software factories every day since I launched Gas Town on January 1st. It was arguably the first software factory in the world. I’m on my sixth factory now, having burned down the previous five. I’ve spent over half a trillion tokens. And even now there’s a lot left to figure…"
+    },
+    {
+      "id": "ttbqlaljjf9t1q928zm3t6wi",
+      "url": "https://x.com/dehumanoadeus/status/2127682154276724987?a=mxV9q9BAQXhWheJ4xv4&s=12",
+      "title": "Gabriel Santos (@DehumanoaDeus) on X",
+      "ts": "2026-12-01T22:49:01-05:00",
+      "description": "Uma empresa de pasta de dente acaba de destruir silenciosamente toda a indústria de pesquisa de mercado e ninguém está falando sobre isso. A Colgate publicou um estudo mostrando que é possível prever a intenção real de compra simplesmente pedindo aos LLMs que interpretem o papel de consumidores.…"
+    },
+    {
+      "id": "gj6an899i4vpld04evpj59p8",
+      "url": "https://x.com/Grirku/status/2127873709553975654",
+      "title": "Grirk on X: \"YOUR OPUS BILL IS 90% GREP. F*CK THAT. Every time Opus 5.5 reads a 2,400-line file to find one null check, you're paying senior-engineer rates for a ctrl+F. Split the work. Opus 5.5 = the brain. Plans, delegates, signs off. Haiku 5.5 = the dogs. Dig through the codebase, each https://t.co/QTNz4MJ5rO\" / X",
+      "ts": "2026-12-01T20:24:29-05:00",
+      "description": "YOUR OPUS BILL IS 90% GREP. F*CK THAT. Every time Opus 5.5 reads a 2,400-line file to find one null check, you’re paying senior-engineer rates for a ctrl+F. Split the work. Opus 5.5 = the brain. Plans, delegates, signs off. Haiku 5.5 = the dogs. Dig through the codebase, each in its own context…"
+    },
+    {
+      "id": "tydu9i3plzjs93kgdwubmy9z",
+      "url": "https://x.com/peter_albert_/status/2127679990468669698",
+      "title": "Peter Albert on X: \"The biggest enabler for us to ship hundreds of PRs per day per engineer and stop reading any code was to go all-in on headless e2e tests with digital twins. Unit tests mostly became useless, current agents are good enough to not get some local logic wrong. But if your tests\" / X",
+      "ts": "2026-12-01T20:11:24-05:00",
+      "description": "The biggest enabler for us to ship hundreds of PRs per day per engineer and stop reading any code was to go all-in on headless e2e tests with digital twins. Unit tests mostly became useless, current agents are good enough to not get some local logic wrong. But if your tests test only user level…"
+    },
     {
       "id": "nr3q2kt2knnry1khtqvo1g23",
       "url": "https://geohot.github.io/blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
@@ -70,48 +98,6 @@
       "title": "MeMo: Memory as a Model",
       "ts": "2026-11-26T10:29:11-05:00",
       "description": "Large language models (LLMs) achieve strong performance across a wide range of tasks, but remain frozen after pretraining until subsequent updates. Many real-world applications require timely, domain-specific information, motivating the need for efficient mechanisms to incorporate new knowledge. In…"
-    },
-    {
-      "id": "thy134elajzzkqtg4zi558a3",
-      "url": "https://github.com/lldap/lldap/blob/main/docs/install.md",
-      "title": "lldap/docs/install.md at main · lldap/lldap",
-      "ts": "2026-11-25T23:13:15-05:00",
-      "description": "Light LDAP implementation. Contribute to lldap/lldap development by creating an account on GitHub."
-    },
-    {
-      "id": "mnln0umuhw735ayg3imse1f4",
-      "url": "https://engineering.atspotify.com/2026/09/portal-by-spotify-cut-my-claude-code-token-usage-by-90",
-      "title": "Portal by Spotify cut my Claude Code token usage by 90% | Spotify Engineering",
-      "ts": "2026-11-25T12:44:23-05:00",
-      "description": "Most of what an AI coding agent does for me isn’t thinking. It’s I/O."
-    },
-    {
-      "id": "x58jpll6ku5jdvhbwkxxmiki",
-      "url": "https://paradev.com/",
-      "title": "Paradev (formerly Superset) - Run an army of coding agents",
-      "ts": "2026-11-25T06:05:54-05:00",
-      "description": "Paradev (formerly Superset): The open-source workspace for Claude Code, Codex, OpenCode, and any agent, locally or in the cloud. Run tasks in parallel on separate branches, and review everything in one place."
-    },
-    {
-      "id": "s1yniplau29rigio78a7t1jy",
-      "url": "https://pub.towardsai.net/5-security-checks-every-app-needs-before-it-launches-c8cc2fd9fc1e",
-      "title": "5 Security Checks Every App Needs Before It Launches | by Sakshi | Nov, 2026 | Towards AI",
-      "ts": "2026-11-24T08:00:58-05:00",
-      "description": "A working engineer’s guide to the checks that stop real attacks, mapped to the OWASP Top 10:2025, with free tools you can run today."
-    },
-    {
-      "id": "l5e0k6mp836q1dzi9q0kv32k",
-      "url": "http://10.0.0.21:8086/unread/entry/262522",
-      "title": "Domain expiry and availability checks with RDAP: curl, Python, and the limits - Miniflux",
-      "ts": "2026-11-24T06:59:45-05:00",
-      "description": null
-    },
-    {
-      "id": "k9gerpr9uvlbr73whzuzbhvo",
-      "url": "https://dev.to/prabhakaranjm/keyless-ai-agents-on-google-cloud-a-practical-guide-to-agent-identity-auth-manager-and-1ebj",
-      "title": "Keyless AI Agents on Google Cloud: A Practical Guide to Agent Identity, Auth Manager and Identity-Based VPC Service Controls - DEV Community",
-      "ts": "2026-11-24T06:54:23-05:00",
-      "description": "How to stop pasting API keys and service account JSON into agents, and give each agent its own…"
     }
   ]
 }
