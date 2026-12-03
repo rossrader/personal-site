@@ -1,6 +1,13 @@
 {
-  "fetchedAt": "2026-12-02T11:00:11.090Z",
+  "fetchedAt": "2026-12-03T11:00:02.971Z",
   "links": [
+    {
+      "id": "bk2oz0gj9su93hqyo7mcjpsr",
+      "url": "https://kulpinski.dev/posts/my-hosting-setup/",
+      "title": "How I run 12 apps on one server, a Mac mini and a lot of agents - Piotr Kulpinski’s Blog",
+      "ts": "2026-12-02T10:42:02-05:00",
+      "description": "The whole setup behind my sites: one €59 Hetzner server, a Mac mini at home, Cloudflare in front, alerts on my phone, and AI agents doing most of the work."
+    },
     {
       "id": "mz3k4wifpo3wso4qno3abrig",
       "url": "https://x.com/steve_yegge/status/2127977854944288923?a=2jF8t0ZzXegzOdf14wc&s=12",
