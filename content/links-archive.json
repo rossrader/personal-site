@@ -1,6 +1,27 @@
 {
-  "fetchedAt": "2026-12-03T11:00:02.971Z",
+  "fetchedAt": "2026-12-04T11:00:02.567Z",
   "links": [
+    {
+      "id": "zgdx90sjkt52ojde7k50tjdl",
+      "url": "https://varlock.dev/",
+      "title": "Varlock - AI-safe .env files",
+      "ts": "2026-12-04T05:34:44-05:00",
+      "description": "AI-safe .env files: schemas for agents, secrets for humans. Validate, secure, and share environment variables with type-safety, leak prevention, and integrations for Next.js, Vite, Astro, and more."
+    },
+    {
+      "id": "mogsicrrabpixxdo4sepucsg",
+      "url": "https://x.com/franzbruckhoff/status/2128452499006751053?a=IGMKn1fOgWkKShqOihY&s=12",
+      "title": "Franz Bruckhoff (@franzbruckhoff) on X",
+      "ts": "2026-12-03T12:18:48-05:00",
+      "description": "Just received new info. The rumors that 2048-bit RSA is no longer safe now have a substantially higher probability of being true. Classical cryptography based on integer factorization, discrete logarithms, pairings and elliptic curves is at near-term risk of being compromised by frontier AI and mu…"
+    },
+    {
+      "id": "nembgt98f5ti3rtu1mspd70c",
+      "url": "https://github.com/andrewyng/openworker",
+      "title": "andrewyng/openworker",
+      "ts": "2026-12-03T11:38:03-05:00",
+      "description": "Contribute to andrewyng/openworker development by creating an account on GitHub."
+    },
     {
       "id": "bk2oz0gj9su93hqyo7mcjpsr",
       "url": "https://kulpinski.dev/posts/my-hosting-setup/",
