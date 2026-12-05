@@ -5,9 +5,23 @@
     <link>https://rossrader.ca/links.html</link>
     <description>Links worth keeping, bookmarked as I go</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 10:34:44 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 00:38:56 GMT</lastBuildDate>
     <atom:link href="https://rossrader.ca/links.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title>Miguel Ríos Berríos on X: “Efficient web tools for agents using Jev” / X</title>
+      <link>https://x.com/miguelriosen/status/2128918632185111002?a=wmwOUOQXrayiwC_OGS4&amp;s=12</link>
+      <guid isPermaLink="false">sxmtqybx1n3g08lr0p2dtwfp</guid>
+      <pubDate>Sat, 05 Dec 2026 00:38:56 GMT</pubDate>
+      <description>Efficient web tools for agents using Jev</description>
+    </item>
+    <item>
+      <title>Maya (@mayaislam_ai) on X</title>
+      <link>https://x.com/mayaislam_ai/status/2128733064708915650?a=ghRA1SoTQ5rxZXjzEtY&amp;s=12</link>
+      <guid isPermaLink="false">s9dg30bp9hj1r7m3yybmdhtb</guid>
+      <pubDate>Fri, 04 Dec 2026 23:56:22 GMT</pubDate>
+      <description>Claude Code feels completely different once you install this. Anthropic quietly released an official plugin called claude-code-setup and it basically turns Claude Code from “pretty good” into an actual AI dev environment. It scans your project and recommends: → hooks → skills → MCP servers → sub…</description>
+    </item>
     <item>
       <title>Varlock - AI-safe .env files</title>
       <link>https://varlock.dev/</link>
@@ -343,20 +357,6 @@
       <guid isPermaLink="false">ifwcpkuh1wftgb3tjs6awvuh</guid>
       <pubDate>Tue, 10 Nov 2026 01:23:06 GMT</pubDate>
       <description>Free, open-source 3D modeling for woodworking and furniture design. Plan shelves, tables, and cabinets with precise dimensions on Windows, macOS, Linux, or in your browser.</description>
-    </item>
-    <item>
-      <title>Foldable Flight: The Best Paper Airplanes in the World!</title>
-      <link>https://www.foldableflight.com/</link>
-      <guid isPermaLink="false">b1u2fmq2xkvagvggupodrrms</guid>
-      <pubDate>Tue, 10 Nov 2026 01:22:35 GMT</pubDate>
-      <description>The world’s largest database of paper airplanes with easy, step-by- step video tutorials for folding each plane!</description>
-    </item>
-    <item>
-      <title>GitHub - emdash-cms/emdash: EmDash is a full-stack TypeScript CMS based on Astro; the spiritual successor to WordPress</title>
-      <link>https://github.com/emdash-cms/emdash</link>
-      <guid isPermaLink="false">aerk3gi7vx6hec975khj123h</guid>
-      <pubDate>Sun, 08 Nov 2026 14:48:34 GMT</pubDate>
-      <description>EmDash is a full-stack TypeScript CMS based on Astro; the spiritual successor to WordPress - emdash-cms/emdash</description>
     </item>
   </channel>
 </rss>
