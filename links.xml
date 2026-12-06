@@ -5,9 +5,58 @@
     <link>https://rossrader.ca/links.html</link>
     <description>Links worth keeping, bookmarked as I go</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 02:05:12 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 17:49:27 GMT</lastBuildDate>
     <atom:link href="https://rossrader.ca/links.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title>delost (@thedelost) on X</title>
+      <link>https://x.com/thedelost/status/2129366055881764957?a=V6HE53WMlNeTsgNCtRI&amp;s=12</link>
+      <guid isPermaLink="false">igmc6y4pz0abszeaybi73ik6</guid>
+      <pubDate>Sun, 06 Dec 2026 17:49:27 GMT</pubDate>
+      <description>this is pure f*cking treasure Anthropic documented one of the most useful things in Claude Code, and almost nobody is using it. The idea: instead of spawning subagents turn by turn, Claude writes a JavaScript script that orchestrates them, and a runtime runs it in the background. Your session st…</description>
+    </item>
+    <item>
+      <title>Arkaydeus 🤘 (@arkaydeus) on X</title>
+      <link>https://x.com/arkaydeus/status/2129591946821976264?a=cUE7l7u2VFWmXH04tAM&amp;s=12</link>
+      <guid isPermaLink="false">lc2x4b2mz47kifq9x3ju6myq</guid>
+      <pubDate>Sun, 06 Dec 2026 17:46:58 GMT</pubDate>
+      <description>MacOS has two potentially critical weaknesses in its OpenSSH implementation which millions of people have on their machines. One of them you can fix today with two lines of config. This is caused by Anthropic and OpenAI apparently having broken or critically compromised non-quantum resistant crypt…</description>
+    </item>
+    <item>
+      <title>Ethan (@ethan11O1) on X</title>
+      <link>https://x.com/ethan11o1/status/2129516208835682796?a=bjgM2KUTCSElTDzc6Vw&amp;s=12</link>
+      <guid isPermaLink="false">bk5l15hmdw8rhs7qhpzanbwb</guid>
+      <pubDate>Sun, 06 Dec 2026 17:44:39 GMT</pubDate>
+      <description>Anthropic ran a pretty hilarious experiment. One Claude writes code. Another reviews it. If bugs are found, the first Claude fixes them. The result? Over 50 rounds of reviews and fixes overnight before a human finally pulled the plug. 59% of the issues flagged involved code that already existed…</description>
+    </item>
+    <item>
+      <title>The Jevons Paradox Is Eating AI and Efficiency Will Not Save Us | HackerNoon</title>
+      <link>https://hackernoon.com/the-jevons-paradox-is-eating-ai-and-efficiency-will-not-save-us?source=rss</link>
+      <guid isPermaLink="false">aborr89yievp4j0iqto6m6ww</guid>
+      <pubDate>Sun, 06 Dec 2026 16:15:48 GMT</pubDate>
+      <description>Every 10x drop in inference cost brings a 100x explosion in demand, and what that means for infrastructure, pricing, and AI governance.</description>
+    </item>
+    <item>
+      <title>When Product Consolidation Becomes Self-Cannibalization: Google’s AI Mistake | by Carbon Plus Silicon | Dec, 2026 | Medium</title>
+      <link>https://carbon-plus-silicon.medium.com/when-product-consolidation-becomes-self-cannibalization-googles-ai-mistake-acfadf98e247</link>
+      <guid isPermaLink="false">xp7c64m0mmsncuy7icb7h6z0</guid>
+      <pubDate>Sun, 06 Dec 2026 16:02:46 GMT</pubDate>
+      <description>The existence of a new technology does not necessarily justify its integration into an existing product.</description>
+    </item>
+    <item>
+      <title>The 6 Phases of the Death of the Open Internet</title>
+      <link>https://www.techpolicy.press/the-6-phases-of-the-death-of-the-open-internet/</link>
+      <guid isPermaLink="false">xrihu8xcmh2fj5cqr4q2wx5u</guid>
+      <pubDate>Sun, 06 Dec 2026 15:09:42 GMT</pubDate>
+      <description>Michael Khoo considers what happened to the internet while we were busy clicking on cats.</description>
+    </item>
+    <item>
+      <title>Claude Ship - Claude Code Docs</title>
+      <link>https://share.google/HR8IgidVAjMTsQxDD</link>
+      <guid isPermaLink="false">kqfm927dolrgfgc84cely13u</guid>
+      <pubDate>Sun, 06 Dec 2026 15:03:55 GMT</pubDate>
+      <description>Meet the Claude Ship agents for GitHub pull requests: Code Review, PR Steward, and Claude Approvals</description>
+    </item>
     <item>
       <title>Autonomous Software With Claude Code: 2,860 Prs in 45 Days | by Taylan Derinbay | Dec, 2026 | Towards AI</title>
       <link>https://pub.towardsai.net/autonomous-software-with-claude-code-2-860-prs-in-45-days-ef4fca89dff9</link>
@@ -308,55 +357,6 @@
       <guid isPermaLink="false">r9rgy79vfdpoxtj0vmzahos2</guid>
       <pubDate>Sun, 15 Nov 2026 15:09:55 GMT</pubDate>
       <description>Following my 3-week visit to Berkeley as described here and featured by ACX here, I told various people I would write in detail why I didn’t stick ar…</description>
-    </item>
-    <item>
-      <title>Motivations and incentives around AGI — LessWrong</title>
-      <link>https://www.lesswrong.com/posts/DonAoEXiRGNFGKhio/motivations-and-incentives-around-agi</link>
-      <guid isPermaLink="false">dqk2do2i72b3f01s7qhhg03v</guid>
-      <pubDate>Sun, 15 Nov 2026 14:39:58 GMT</pubDate>
-      <description>AI use disclosure: I dictated this text to Claude in a mix of Russian and English, then edited it. …</description>
-    </item>
-    <item>
-      <title>Poisoned Training Artifacts Hijack Coding Agents</title>
-      <link>https://blog.neticslabs.com/post-training-supply-chain-coding-agent-backdoor/</link>
-      <guid isPermaLink="false">pcrka3toaxyvorsdqj354h8y</guid>
-      <pubDate>Sun, 15 Nov 2026 14:36:30 GMT</pubDate>
-      <description>Microsoft’s AI Red Team measured two paths that plant hidden behaviour in a coding agent, one through the fine-tuning dataset and one through the checkpoint itself.</description>
-    </item>
-    <item>
-      <title>Binary Logic Breaks AI Safety — and Is Analyzing Prompt Injections Pointless? “Yes, No, Probably!”</title>
-      <link>https://medium.com/@kate8382/binary-logic-breaks-ai-safety-and-is-analyzing-prompt-injections-pointless-yes-no-probably-9244fd52e359</link>
-      <guid isPermaLink="false">cc754vlwvoemkvtvplvmuonh</guid>
-      <pubDate>Sun, 15 Nov 2026 12:22:20 GMT</pubDate>
-      <description>Imagine a simple everyday situation. Someone asks you: “Want some coffee?” You reply: “Yes, no, probably” (“Да нет, наверное”).</description>
-    </item>
-    <item>
-      <title>idk · Keep up with your agent’s code</title>
-      <link>https://idk-ide.com/</link>
-      <guid isPermaLink="false">cjdogi9cxqlwehz3dc3h428m</guid>
-      <pubDate>Fri, 13 Nov 2026 22:19:59 GMT</pubDate>
-      <description>idk explains the code your AI agent writes, feature by feature, in plain steps, so you can keep up without reading it. Free for macOS, with Windows and Linux coming soon.</description>
-    </item>
-    <item>
-      <title>GitHub - milind-soni/OpenMausBot: Open-source Grok Bot alternative with a virtual machine that bots can use</title>
-      <link>https://github.com/milind-soni/OpenMausBot</link>
-      <guid isPermaLink="false">kova65cc2m1hynva8ptg5pux</guid>
-      <pubDate>Thu, 12 Nov 2026 03:47:09 GMT</pubDate>
-      <description>Open-source Grok Bot alternative with a virtual machine that bots can use - milind-soni/OpenMausBot</description>
-    </item>
-    <item>
-      <title>Netlify (@Netlify) on X</title>
-      <link>https://x.com/Netlify/status/2120237002885136563</link>
-      <guid isPermaLink="false">v45gyphpjngdf61ors8aldnl</guid>
-      <pubDate>Thu, 12 Nov 2026 03:42:20 GMT</pubDate>
-      <description>Introducing Netlify Server: a long-running server for your app’s backend, in Early Access today. Build AI agents, collaborative apps, multiplayer games, and chat apps, then deploy them like the rest of your Netlify project.</description>
-    </item>
-    <item>
-      <title>liquid.ai</title>
-      <link>https://www.liquid.ai/blog/lfm3</link>
-      <guid isPermaLink="false">c3cnz41hj4jhm3mo7od3oc24</guid>
-      <pubDate>Wed, 11 Nov 2026 13:00:20 GMT</pubDate>
-      <description>liquid.ai</description>
     </item>
   </channel>
 </rss>
