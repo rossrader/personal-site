@@ -5,9 +5,44 @@
     <link>https://rossrader.ca/links.html</link>
     <description>Links worth keeping, bookmarked as I go</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 00:38:56 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 02:05:12 GMT</lastBuildDate>
     <atom:link href="https://rossrader.ca/links.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title>Autonomous Software With Claude Code: 2,860 Prs in 45 Days | by Taylan Derinbay | Dec, 2026 | Towards AI</title>
+      <link>https://pub.towardsai.net/autonomous-software-with-claude-code-2-860-prs-in-45-days-ef4fca89dff9</link>
+      <guid isPermaLink="false">xjje816exnm6gcynm8bgyqjx</guid>
+      <pubDate>Sun, 06 Dec 2026 02:05:12 GMT</pubDate>
+      <description>I wrote this post in Turkish; the English translation was done with AI help and edited by me.</description>
+    </item>
+    <item>
+      <title>Your WAF Is Probably Blocking ChatGPT-User. Here&apos;s a CI Test That Catches It. - DEV Community</title>
+      <link>https://dev.to/furqank729/your-waf-is-probably-blocking-chatgpt-user-heres-a-ci-test-that-catches-it-51m7</link>
+      <guid isPermaLink="false">o6ab3g5osu61q9uk4l4agd5t</guid>
+      <pubDate>Sun, 06 Dec 2026 01:54:52 GMT</pubDate>
+      <description>Here’s a failure that’s very common and almost never noticed: The marketing team asks “can ChatGPT…</description>
+    </item>
+    <item>
+      <title>Meta Harness: Who Tests Your Test Harness? | Daniel Sam Pete Thiyagu</title>
+      <link>http://dthiyagu.com/blog/2026-12-05-meta-harness-who-tests-your-test-harness.html</link>
+      <guid isPermaLink="false">vfb6px0en4l8pfynk5kydx4s</guid>
+      <pubDate>Sun, 06 Dec 2026 01:18:10 GMT</pubDate>
+      <description>dthiyagu.com</description>
+    </item>
+    <item>
+      <title>Qwen/Qwen4-35B-A3B · Hugging Face</title>
+      <link>https://huggingface.co/Qwen/Qwen4-35B-A3B</link>
+      <guid isPermaLink="false">au3fgdw0gurfqikj2g5x0qzw</guid>
+      <pubDate>Sat, 05 Dec 2026 14:45:14 GMT</pubDate>
+      <description>Image-Text-to-Text model with 57B parameters. Download, explore files and run it on Hugging Face.</description>
+    </item>
+    <item>
+      <title>AI Agents in CI/CD: Automating Build Failure Analysis | AddWeb Digital</title>
+      <link>https://medium.com/addweb-engineering/ai-agents-in-ci-cd-automating-build-failure-0da09128b489</link>
+      <guid isPermaLink="false">p9jasd1lvt38f47lh8zpfksf</guid>
+      <pubDate>Sat, 05 Dec 2026 12:28:26 GMT</pubDate>
+      <description>Table of Contents</description>
+    </item>
     <item>
       <title>Miguel Ríos Berríos on X: “Efficient web tools for agents using Jev” / X</title>
       <link>https://x.com/miguelriosen/status/2128918632185111002?a=wmwOUOQXrayiwC_OGS4&amp;s=12</link>
@@ -322,41 +357,6 @@
       <guid isPermaLink="false">c3cnz41hj4jhm3mo7od3oc24</guid>
       <pubDate>Wed, 11 Nov 2026 13:00:20 GMT</pubDate>
       <description>liquid.ai</description>
-    </item>
-    <item>
-      <title>Can a Linear Program Do Weight-Space Programming?</title>
-      <link>https://nathan.rs/posts/weight-space-lp/</link>
-      <guid isPermaLink="false">vksdz5nii8el9li7hgnv8t4v</guid>
-      <pubDate>Wed, 11 Nov 2026 12:55:04 GMT</pubDate>
-      <description>Last week, MIT CSAIL published Sparks of Weight-Space Programming. Given the raw weights of a small network, GPT-6 Astra could tell which game it had been …</description>
-    </item>
-    <item>
-      <title>Dimitris Papailiopoulos on X: “Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents” / X</title>
-      <link>https://x.com/DimitrisPapail/status/2120245027804705121</link>
-      <guid isPermaLink="false">qmunudou2ize2fahl0zabo3h</guid>
-      <pubDate>Wed, 11 Nov 2026 12:53:01 GMT</pubDate>
-      <description>Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents</description>
-    </item>
-    <item>
-      <title>Rooting multiple ISPs with hyperglass</title>
-      <link>https://hyperpwn.xyz/</link>
-      <guid isPermaLink="false">ia9gex7ov15dbb0y9394x3cv</guid>
-      <pubDate>Wed, 11 Nov 2026 03:25:49 GMT</pubDate>
-      <description>An unauthenticated command injection in hyperglass /api/query, and the 36 ISP and hosting footholds behind it.</description>
-    </item>
-    <item>
-      <title>USPS® ZIP Code Boundaries | PostalPro</title>
-      <link>https://postalpro.usps.com/zcb</link>
-      <guid isPermaLink="false">y6htnbwaq8lkqzriohy2fo79</guid>
-      <pubDate>Tue, 10 Nov 2026 01:24:28 GMT</pubDate>
-      <description>postalpro.usps.com</description>
-    </item>
-    <item>
-      <title>BenchUp — Free 3D Woodworking &amp; Furniture Design App</title>
-      <link>https://ketchup3d.github.io/app/</link>
-      <guid isPermaLink="false">ifwcpkuh1wftgb3tjs6awvuh</guid>
-      <pubDate>Tue, 10 Nov 2026 01:23:06 GMT</pubDate>
-      <description>Free, open-source 3D modeling for woodworking and furniture design. Plan shelves, tables, and cabinets with precise dimensions on Windows, macOS, Linux, or in your browser.</description>
     </item>
   </channel>
 </rss>

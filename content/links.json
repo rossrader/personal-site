@@ -1,6 +1,41 @@
 {
-  "fetchedAt": "2026-12-05T11:00:02.042Z",
+  "fetchedAt": "2026-12-06T11:00:01.357Z",
   "links": [
+    {
+      "id": "xjje816exnm6gcynm8bgyqjx",
+      "url": "https://pub.towardsai.net/autonomous-software-with-claude-code-2-860-prs-in-45-days-ef4fca89dff9",
+      "title": "Autonomous Software With Claude Code: 2,860 Prs in 45 Days | by Taylan Derinbay | Dec, 2026 | Towards AI",
+      "ts": "2026-12-05T21:05:12-05:00",
+      "description": "I wrote this post in Turkish; the English translation was done with AI help and edited by me."
+    },
+    {
+      "id": "o6ab3g5osu61q9uk4l4agd5t",
+      "url": "https://dev.to/furqank729/your-waf-is-probably-blocking-chatgpt-user-heres-a-ci-test-that-catches-it-51m7",
+      "title": "Your WAF Is Probably Blocking ChatGPT-User. Here's a CI Test That Catches It. - DEV Community",
+      "ts": "2026-12-05T20:54:52-05:00",
+      "description": "Here’s a failure that’s very common and almost never noticed: The marketing team asks “can ChatGPT…"
+    },
+    {
+      "id": "vfb6px0en4l8pfynk5kydx4s",
+      "url": "http://dthiyagu.com/blog/2026-12-05-meta-harness-who-tests-your-test-harness.html",
+      "title": "Meta Harness: Who Tests Your Test Harness? | Daniel Sam Pete Thiyagu",
+      "ts": "2026-12-05T20:18:10-05:00",
+      "description": null
+    },
+    {
+      "id": "au3fgdw0gurfqikj2g5x0qzw",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "title": "Qwen/Qwen4-35B-A3B · Hugging Face",
+      "ts": "2026-12-05T09:45:14-05:00",
+      "description": "Image-Text-to-Text model with 57B parameters. Download, explore files and run it on Hugging Face."
+    },
+    {
+      "id": "p9jasd1lvt38f47lh8zpfksf",
+      "url": "https://medium.com/addweb-engineering/ai-agents-in-ci-cd-automating-build-failure-0da09128b489",
+      "title": "AI Agents in CI/CD: Automating Build Failure Analysis | AddWeb Digital",
+      "ts": "2026-12-05T07:28:26-05:00",
+      "description": "Table of Contents"
+    },
     {
       "id": "sxmtqybx1n3g08lr0p2dtwfp",
       "url": "https://x.com/miguelriosen/status/2128918632185111002?a=wmwOUOQXrayiwC_OGS4&s=12",
@@ -91,20 +126,6 @@
       "title": "Stale Instruction Files Override the Code in Coding Agents: A One-Sentence Fix",
       "ts": "2026-11-29T15:26:23-05:00",
       "description": "Purpose: Coding agents follow a project’s instruction file, such as CLAUDE.md or AGENTS.md, even when it disagrees with the existing code and even when they notice the disagreement. We measure this behaviour and test whether one sentence in the user’s own instruction file makes agents follow the…"
-    },
-    {
-      "id": "v3fr9myw87vjgycytn4lj0gg",
-      "url": "https://arxiv.org/abs/2611.31794",
-      "title": "AGL-SKILL: Coding Harnesses as Agentic Optimizers",
-      "ts": "2026-11-28T08:31:44-05:00",
-      "description": "Frontier models are increasingly used through harnesses as agents, with growing autonomy to do useful work. Agent performance can often be enhanced by the use of skills: reusable workflows, code, and prompts that provide task-related information or guide the behaviour of the model. Skills, being…"
-    },
-    {
-      "id": "t4nuv48wd8btikipneygfn2q",
-      "url": "https://x.com/PythonDvz/status/2126413501417533452",
-      "title": "Dvz | Python Architect (@PythonDvz) on X",
-      "ts": "2026-11-28T04:30:24-05:00",
-      "description": "40 Claude Code commands split into daily essentials and power moves. Which shortcut do you reach for most?"
     }
   ]
 }
