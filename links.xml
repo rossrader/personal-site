@@ -5,9 +5,37 @@
     <link>https://rossrader.ca/links.html</link>
     <description>Links worth keeping, bookmarked as I go</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 17:49:27 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 19:20:58 GMT</lastBuildDate>
     <atom:link href="https://rossrader.ca/links.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title>Cloudflare Quick Tunnels</title>
+      <link>https://try.cloudflare.com/</link>
+      <guid isPermaLink="false">psv43zo5zj8r092s9gk137qh</guid>
+      <pubDate>Sun, 06 Dec 2026 19:20:58 GMT</pubDate>
+      <description>Put localhost on the Internet with a free, encrypted Cloudflare Quick Tunnel. No account, DNS, or open ports required.</description>
+    </item>
+    <item>
+      <title>The Last Human Release of SQLite | HackerNoon</title>
+      <link>https://hackernoon.com/the-last-human-release-of-sqlite</link>
+      <guid isPermaLink="false">kqocchnpuqwvgskhow7actl8</guid>
+      <pubDate>Sun, 06 Dec 2026 18:27:17 GMT</pubDate>
+      <description>SQLite runs on billions of devices, and its creator Richard Hipp promised to support it until 2050. Then, AI-generated bug reports started pouring in.</description>
+    </item>
+    <item>
+      <title>Skunzu (@skunzu) on X</title>
+      <link>https://x.com/skunzu/status/2129310392597786807?a=RpVnruPh_UYhcty4MGU&amp;s=12</link>
+      <guid isPermaLink="false">hyaokaj5ln0xeikxwdtbf80o</guid>
+      <pubDate>Sun, 06 Dec 2026 18:24:12 GMT</pubDate>
+      <description>YOU’RE PAYING SONNET RATES FOR TURNS HAIKU CAN DO. F*CK THAT. Anthropic tested it on their own BrowseComp benchmark. Haiku alone: 19.7% Haiku with Opus on call as an advisor: 41.2% 2x the score, and 85% cheaper per task than running Sonnet. Opus-level judgment on the hard calls. Haiku prices fo…</description>
+    </item>
+    <item>
+      <title>mirku (@mirku21) on X</title>
+      <link>https://x.com/mirku21/status/2129320026658521320?a=avnBUqJp0gCpmqLaeqU&amp;s=12</link>
+      <guid isPermaLink="false">k8ra6ee58ici47txi1jy61yn</guid>
+      <pubDate>Sun, 06 Dec 2026 18:03:53 GMT</pubDate>
+      <description>Almost nobody knows Anthropic built a live token &amp; cost tracker for Claude Code Run Claude Fable 5.2, Mythos 5.2, or Opus 5.5 daily and one env var exposes every dollar burned, every cache miss, and how to cut spend by 70%+ Most people hit their usage limit blind, while anthropics/claude-code-mon…</description>
+    </item>
     <item>
       <title>delost (@thedelost) on X</title>
       <link>https://x.com/thedelost/status/2129366055881764957?a=V6HE53WMlNeTsgNCtRI&amp;s=12</link>
@@ -52,7 +80,7 @@
     </item>
     <item>
       <title>Claude Ship - Claude Code Docs</title>
-      <link>https://share.google/HR8IgidVAjMTsQxDD</link>
+      <link>https://code.claude.com/docs/en/claude-ship</link>
       <guid isPermaLink="false">kqfm927dolrgfgc84cely13u</guid>
       <pubDate>Sun, 06 Dec 2026 15:03:55 GMT</pubDate>
       <description>Meet the Claude Ship agents for GitHub pull requests: Code Review, PR Steward, and Claude Approvals</description>
@@ -329,34 +357,6 @@
       <guid isPermaLink="false">rzqnikvl76xv7uy5leuklfum</guid>
       <pubDate>Fri, 20 Nov 2026 23:01:00 GMT</pubDate>
       <description>Static plans break. Replanning after every step burns money and makes long tasks worse. The real engineering skill is knowing when to…</description>
-    </item>
-    <item>
-      <title>Harnesses That Improve Themselves: A Unifying Framework for Self-Improving Agent Harnesses</title>
-      <link>https://arxiv.org/abs/2611.22299</link>
-      <guid isPermaLink="false">zv35o25auohba8wz4wjlsdrm</guid>
-      <pubDate>Fri, 20 Nov 2026 21:44:23 GMT</pubDate>
-      <description>Whether a foundation model succeeds as an autonomous agent depends as much on its runtime software as on its weights. This runtime, the agent harness, manages context and memory, steers multi-turn control, executes tool actions in sandboxes, and verifies work before stopping. Because models differ…</description>
-    </item>
-    <item>
-      <title>PentAGI — Autonomous AI agents for penetration testing</title>
-      <link>https://pentagi.com/</link>
-      <guid isPermaLink="false">bujikjorxwzbwjugb4msnouz</guid>
-      <pubDate>Thu, 19 Nov 2026 02:38:53 GMT</pubDate>
-      <description>PentAGI is a fully autonomous multi-agent system that plans and runs penetration tests in an isolated sandbox — self-hosted, open source, enterprise-ready.</description>
-    </item>
-    <item>
-      <title>Open-Source ESP32 Robot Brings AI To The Desktop - Open Source For You</title>
-      <link>https://www.opensourceforu.com/2026/11/open-source-esp32-robot-brings-ai-to-the-desktop/</link>
-      <guid isPermaLink="false">fgqsvr3p4idxsukyfesicybs</guid>
-      <pubDate>Wed, 18 Nov 2026 00:58:36 GMT</pubDate>
-      <description>RIG-TARS combines an ESP32-S3, three servo-driven sections and voice interaction in a 3D-printable robot, with firmware and development</description>
-    </item>
-    <item>
-      <title>On the Brutality of Amdahl&apos;s Law — LessWrong</title>
-      <link>https://www.lesswrong.com/posts/bMsQ44sKqrFWjuHPb/on-the-brutality-of-amdahl-s-law</link>
-      <guid isPermaLink="false">r9rgy79vfdpoxtj0vmzahos2</guid>
-      <pubDate>Sun, 15 Nov 2026 15:09:55 GMT</pubDate>
-      <description>Following my 3-week visit to Berkeley as described here and featured by ACX here, I told various people I would write in detail why I didn’t stick ar…</description>
     </item>
   </channel>
 </rss>

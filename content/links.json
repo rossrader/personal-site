@@ -1,6 +1,34 @@
 {
-  "fetchedAt": "2026-12-06T18:03:21.050Z",
+  "fetchedAt": "2026-12-07T11:00:03.849Z",
   "links": [
+    {
+      "id": "psv43zo5zj8r092s9gk137qh",
+      "url": "https://try.cloudflare.com/",
+      "title": "Cloudflare Quick Tunnels",
+      "ts": "2026-12-06T14:20:58-05:00",
+      "description": "Put localhost on the Internet with a free, encrypted Cloudflare Quick Tunnel. No account, DNS, or open ports required."
+    },
+    {
+      "id": "kqocchnpuqwvgskhow7actl8",
+      "url": "https://hackernoon.com/the-last-human-release-of-sqlite",
+      "title": "The Last Human Release of SQLite | HackerNoon",
+      "ts": "2026-12-06T13:27:17-05:00",
+      "description": "SQLite runs on billions of devices, and its creator Richard Hipp promised to support it until 2050. Then, AI-generated bug reports started pouring in."
+    },
+    {
+      "id": "hyaokaj5ln0xeikxwdtbf80o",
+      "url": "https://x.com/skunzu/status/2129310392597786807?a=RpVnruPh_UYhcty4MGU&s=12",
+      "title": "Skunzu (@skunzu) on X",
+      "ts": "2026-12-06T13:24:12-05:00",
+      "description": "YOU’RE PAYING SONNET RATES FOR TURNS HAIKU CAN DO. F*CK THAT. Anthropic tested it on their own BrowseComp benchmark. Haiku alone: 19.7% Haiku with Opus on call as an advisor: 41.2% 2x the score, and 85% cheaper per task than running Sonnet. Opus-level judgment on the hard calls. Haiku prices fo…"
+    },
+    {
+      "id": "k8ra6ee58ici47txi1jy61yn",
+      "url": "https://x.com/mirku21/status/2129320026658521320?a=avnBUqJp0gCpmqLaeqU&s=12",
+      "title": "mirku (@mirku21) on X",
+      "ts": "2026-12-06T13:03:53-05:00",
+      "description": "Almost nobody knows Anthropic built a live token & cost tracker for Claude Code Run Claude Fable 5.2, Mythos 5.2, or Opus 5.5 daily and one env var exposes every dollar burned, every cache miss, and how to cut spend by 70%+ Most people hit their usage limit blind, while anthropics/claude-code-mon…"
+    },
     {
       "id": "igmc6y4pz0abszeaybi73ik6",
       "url": "https://x.com/thedelost/status/2129366055881764957?a=V6HE53WMlNeTsgNCtRI&s=12",
@@ -45,7 +73,7 @@
     },
     {
       "id": "kqfm927dolrgfgc84cely13u",
-      "url": "https://share.google/HR8IgidVAjMTsQxDD",
+      "url": "https://code.claude.com/docs/en/claude-ship",
       "title": "Claude Ship - Claude Code Docs",
       "ts": "2026-12-06T10:03:55-05:00",
       "description": "Meet the Claude Ship agents for GitHub pull requests: Code Review, PR Steward, and Claude Approvals"
