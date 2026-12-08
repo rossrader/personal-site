@@ -1,6 +1,13 @@
 {
-  "fetchedAt": "2026-12-07T11:00:03.849Z",
+  "fetchedAt": "2026-12-08T11:00:01.741Z",
   "links": [
+    {
+      "id": "j7keeluhfaq7yzuia134flts",
+      "url": "https://engineering.atspotify.com/2026/9/portal-by-spotify-cut-my-claude-code-token-usage-by-90",
+      "title": "Portal by Spotify cut my Claude Code token usage by 90% | Spotify Engineering",
+      "ts": "2026-12-07T06:08:28-05:00",
+      "description": "Most of what an AI coding agent does for me isn’t thinking. It’s I/O."
+    },
     {
       "id": "psv43zo5zj8r092s9gk137qh",
       "url": "https://try.cloudflare.com/",
@@ -1764,13 +1771,6 @@
       "title": "GitHub - victordibia/designing-multiagent-systems: Building LLM-Enabled Multi Agent Applications from Scratch",
       "ts": "2026-09-10T06:33:26-04:00",
       "description": "Building LLM-Enabled Multi Agent Applications from Scratch - victordibia/designing-multiagent-systems"
-    },
-    {
-      "id": "j7keeluhfaq7yzuia134flts",
-      "url": "https://engineering.atspotify.com/2026/9/portal-by-spotify-cut-my-claude-code-token-usage-by-90",
-      "title": "Portal by Spotify cut my Claude Code token usage by 90% | Spotify Engineering",
-      "ts": "2026-09-09T05:42:28-04:00",
-      "description": "Most of what an AI coding agent does for me isn’t thinking. It’s I/O."
     },
     {
       "id": "gc96e2rr41p00c2x4w5f50af",

@@ -5,9 +5,16 @@
     <link>https://rossrader.ca/links.html</link>
     <description>Links worth keeping, bookmarked as I go</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 19:20:58 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 11:08:28 GMT</lastBuildDate>
     <atom:link href="https://rossrader.ca/links.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title>Portal by Spotify cut my Claude Code token usage by 90% | Spotify Engineering</title>
+      <link>https://engineering.atspotify.com/2026/9/portal-by-spotify-cut-my-claude-code-token-usage-by-90</link>
+      <guid isPermaLink="false">j7keeluhfaq7yzuia134flts</guid>
+      <pubDate>Mon, 07 Dec 2026 11:08:28 GMT</pubDate>
+      <description>Most of what an AI coding agent does for me isn’t thinking. It’s I/O.</description>
+    </item>
     <item>
       <title>Cloudflare Quick Tunnels</title>
       <link>https://try.cloudflare.com/</link>
@@ -350,13 +357,6 @@
       <guid isPermaLink="false">gsmqbxspt8rjuj3t2cld6pno</guid>
       <pubDate>Sat, 21 Nov 2026 02:17:22 GMT</pubDate>
       <description>Your AI software factory, as code: agents that triage, implement, review and fix your GitHub repository, described in readable files and run with Claude Code on your machine or your team&amp;#39;s serv…</description>
-    </item>
-    <item>
-      <title>Why Autonomous Agents Need Adaptive Planning, and How to Implement and Test It With Python And Llms | by Nirav Vaghasiya | Nov, 2026 | Towards AI</title>
-      <link>https://pub.towardsai.net/why-autonomous-agents-need-adaptive-planning-and-how-to-implement-and-test-it-with-python-and-llms-abe7ccf3589b</link>
-      <guid isPermaLink="false">rzqnikvl76xv7uy5leuklfum</guid>
-      <pubDate>Fri, 20 Nov 2026 23:01:00 GMT</pubDate>
-      <description>Static plans break. Replanning after every step burns money and makes long tasks worse. The real engineering skill is knowing when to…</description>
     </item>
   </channel>
 </rss>

@@ -1,6 +1,13 @@
 {
-  "fetchedAt": "2026-12-07T11:00:03.849Z",
+  "fetchedAt": "2026-12-08T11:00:01.741Z",
   "links": [
+    {
+      "id": "j7keeluhfaq7yzuia134flts",
+      "url": "https://engineering.atspotify.com/2026/9/portal-by-spotify-cut-my-claude-code-token-usage-by-90",
+      "title": "Portal by Spotify cut my Claude Code token usage by 90% | Spotify Engineering",
+      "ts": "2026-12-07T06:08:28-05:00",
+      "description": "Most of what an AI coding agent does for me isn’t thinking. It’s I/O."
+    },
     {
       "id": "psv43zo5zj8r092s9gk137qh",
       "url": "https://try.cloudflare.com/",
@@ -182,20 +189,6 @@
       "title": "Peter Albert on X: \"The biggest enabler for us to ship hundreds of PRs per day per engineer and stop reading any code was to go all-in on headless e2e tests with digital twins. Unit tests mostly became useless, current agents are good enough to not get some local logic wrong. But if your tests\" / X",
       "ts": "2026-12-01T20:11:24-05:00",
       "description": "The biggest enabler for us to ship hundreds of PRs per day per engineer and stop reading any code was to go all-in on headless e2e tests with digital twins. Unit tests mostly became useless, current agents are good enough to not get some local logic wrong. But if your tests test only user level…"
-    },
-    {
-      "id": "nr3q2kt2knnry1khtqvo1g23",
-      "url": "https://geohot.github.io/blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
-      "title": "AI is Now Smarter than Me | the singularity is nearer",
-      "ts": "2026-11-30T23:37:57-05:00",
-      "description": "Astra 6.2 is the first where I saw it exceed me on programming micro, I mean micro in the video game sense, like for a small block of code it often writes a better solution than I would. I had all the models do the first week’s 10-411 assignment, Astra was the only model to fail 0 of the hidden…"
-    },
-    {
-      "id": "u8nd0tjcey2ej4h7elh8vyuo",
-      "url": "https://x.com/emollick/status/2126883401353544080",
-      "title": "Ethan Mollick on X: \"The personal agents from OpenAI, Google, and Anthropic, as good as they are, are not the main projects of the Labs, especially as OpenAI &amp; Anthropic focus on enterprise. Muse seems to be a primary AI product for Meta, and I expect the focus (and cash) will keep it evolving fast.\" / X",
-      "ts": "2026-11-30T15:51:55-05:00",
-      "description": "The personal agents from OpenAI, Google, and Anthropic, as good as they are, are not the main projects of the Labs, especially as OpenAI & Anthropic focus on enterprise. Muse seems to be a primary AI product for Meta, and I expect the focus (and cash) will keep it evolving fast."
     }
   ]
 }
