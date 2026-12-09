@@ -1,6 +1,13 @@
 {
-  "fetchedAt": "2026-12-09T02:47:51.565Z",
+  "fetchedAt": "2026-12-09T11:00:03.466Z",
   "links": [
+    {
+      "id": "z18lf1l05h3lzbyra56h26qt",
+      "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+      "title": "Unhobbling agent harnesses / claude.dev Blog",
+      "ts": "2026-12-08T21:54:58-05:00",
+      "description": "Common anti-patterns to avoid."
+    },
     {
       "id": "uaumo5o03q8b32l22pahlofa",
       "url": "https://stitch.google.com/loop/#id=I0_1796738031528&_gfid=I0_1796738031528",

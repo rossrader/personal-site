@@ -5,9 +5,16 @@
     <link>https://rossrader.ca/links.html</link>
     <description>Links worth keeping, bookmarked as I go</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 13:57:19 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 02:54:58 GMT</lastBuildDate>
     <atom:link href="https://rossrader.ca/links.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title>Unhobbling agent harnesses / claude.dev Blog</title>
+      <link>https://claude.dev/blog/unhobbling-agent-harnesses/</link>
+      <guid isPermaLink="false">z18lf1l05h3lzbyra56h26qt</guid>
+      <pubDate>Wed, 09 Dec 2026 02:54:58 GMT</pubDate>
+      <description>Common anti-patterns to avoid.</description>
+    </item>
     <item>
       <title>Home - Stitch Loop</title>
       <link>https://stitch.google.com/loop/#id=I0_1796738031528&amp;_gfid=I0_1796738031528</link>
@@ -350,13 +357,6 @@
       <guid isPermaLink="false">up2obxy3lv0ham6zhafkcny6</guid>
       <pubDate>Sat, 21 Nov 2026 11:39:49 GMT</pubDate>
       <description>If you’re funding or starting an AI company in 2025, Rich Sutton’s ‘bitter lesson’ should terrify and guide you</description>
-    </item>
-    <item>
-      <title>The Bitter Lesson</title>
-      <link>http://www.incompleteideas.net/IncIdeas/BitterLesson.html</link>
-      <guid isPermaLink="false">lxplci2youhhl3ov3ug48r9z</guid>
-      <pubDate>Sat, 21 Nov 2026 11:04:18 GMT</pubDate>
-      <description>incompleteideas.net</description>
     </item>
   </channel>
 </rss>
