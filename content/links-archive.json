@@ -1,6 +1,20 @@
 {
-  "fetchedAt": "2026-12-08T11:00:01.741Z",
+  "fetchedAt": "2026-12-09T02:47:51.565Z",
   "links": [
+    {
+      "id": "uaumo5o03q8b32l22pahlofa",
+      "url": "https://stitch.google.com/loop/#id=I0_1796738031528&_gfid=I0_1796738031528",
+      "title": "Home - Stitch Loop",
+      "ts": "2026-12-08T08:57:19-05:00",
+      "description": "Loop turns scattered signals into one clear priority, ships the fix, and monitors the metric."
+    },
+    {
+      "id": "zf2ladhwd9a1hci6tu4fawzw",
+      "url": "https://github.com/yeehaa123/paperstage",
+      "title": "GitHub - yeehaa123/paperstage: Presentations in layers, written as markdown",
+      "ts": "2026-12-08T08:12:26-05:00",
+      "description": "Presentations in layers, written as markdown. Contribute to yeehaa123/paperstage development by creating an account on GitHub."
+    },
     {
       "id": "j7keeluhfaq7yzuia134flts",
       "url": "https://engineering.atspotify.com/2026/9/portal-by-spotify-cut-my-claude-code-token-usage-by-90",
@@ -1823,10 +1837,10 @@
     },
     {
       "id": "alxrv5ykzub2cjvtaxal0pwi",
-      "url": "https://x.com/tom_doerr/status/2092457915152015617",
-      "title": "Tom Dörr (@tom_doerr) on X",
+      "url": "https://github.com/charlie947/social-media-skills",
+      "title": "GitHub - charlie947/social-media-skills",
       "ts": "2026-08-26T04:52:37-04:00",
-      "description": "Provides a set of Claude skills that allow an AI agent to manage cross-platform social media workflows, including post writing, video scripting, and profile optimization. https://t.co/difi4vhxSV"
+      "description": "Contribute to charlie947/social-media-skills development by creating an account on GitHub."
     },
     {
       "id": "b8lwxs7je4rumx1cx4l5uoja",
@@ -1844,10 +1858,10 @@
     },
     {
       "id": "h5g7foc8jv6dzv81uowf54vl",
-      "url": "https://x.com/tom_doerr/status/2092416434529816792",
-      "title": "Tom Dörr (@tom_doerr) on X",
+      "url": "https://github.com/wilwaldon/Claude-Code-Frontend-Design-Toolkit",
+      "title": "GitHub - wilwaldon/Claude-Code-Frontend-Design-Toolkit: Everything I’ve found that actually makes Claude Code output better-looking frontends. Skills, plugins, MCP servers, CLAUDE.md tricks",
       "ts": "2026-08-25T21:59:37-04:00",
-      "description": "Provides skills, plugins, and MCP servers to Claude Code to generate better-looking frontends. https://t.co/cS1n9T4oBL"
+      "description": "Everything I’ve found that actually makes Claude Code output better-looking frontends. Skills, plugins, MCP servers, CLAUDE.md tricks - wilwaldon/Claude-Code-Frontend-Design-Toolkit"
     },
     {
       "id": "pxdpafzmyezmw7wm1nh6d8bt",
@@ -1865,10 +1879,10 @@
     },
     {
       "id": "opmdu20vr9dgd059a0brsqit",
-      "url": "https://x.com/tom_doerr/status/2092370736744665163",
-      "title": "Tom Dörr (@tom_doerr) on X",
+      "url": "https://github.com/evoiz/Agentic-Design-Patterns",
+      "title": "GitHub - evoiz/Agentic-Design-Patterns",
       "ts": "2026-08-25T21:04:27-04:00",
-      "description": "Antonio Gulli’s guide provides a hands-on approach to agentic design patterns, featuring code notebooks for prompt chaining, routing, reflection, tool use, planning, and multi-agent systems. https://t.co/a0UplMrtyS"
+      "description": "Contribute to evoiz/Agentic-Design-Patterns development by creating an account on GitHub."
     },
     {
       "id": "cckrtut65vwztz1w0od5pbmr",
@@ -1907,10 +1921,10 @@
     },
     {
       "id": "n95vx6e1k2l1z2xxkfehzq36",
-      "url": "https://x.com/tom_doerr/status/2090900754814980478",
-      "title": "Tom Dörr (@tom_doerr) on X",
+      "url": "https://github.com/Agentfy-io/Agentfy",
+      "title": "GitHub - Agentfy-io/Agentfy: 🤖 Agentfy is a modular microservices architecture designed to process user requests and execute workflows across multiple social media platforms. ASK ONCE, LET THE AGENT DO THE REST!",
       "ts": "2026-08-22T22:15:01-04:00",
-      "description": "Orchestrates multi-agent workflows for social media buyer targeting, cross-platform promotions, and messaging support. https://t.co/FexjZdlrjf"
+      "description": "🤖 Agentfy is a modular microservices architecture designed to process user requests and execute workflows across multiple social media platforms. ASK ONCE, LET THE AGENT DO THE REST! - Agentfy-io/…"
     },
     {
       "id": "jbdjy1svpr9uozl27umekrqh",
@@ -1956,10 +1970,10 @@
     },
     {
       "id": "m2xo4uov2a83cgnsyw8bk9tm",
-      "url": "https://x.com/tom_doerr/status/2089913226913849505",
-      "title": "Tom Dörr (@tom_doerr) on X",
+      "url": "https://github.com/mikiarlo3/ai-copywriter",
+      "title": "GitHub - mikiarlo3/ai-copywriter: An AI copywriter that uses real copywriting skills + real marketing knowledge with human tone.",
       "ts": "2026-08-20T22:36:46-04:00",
-      "description": "Writes marketing copy and strips out every sign of AI-written language so the final text reads as if a human wrote it. https://t.co/Dc7vg8zcAX"
+      "description": "An AI copywriter that uses real copywriting skills + real marketing knowledge with human tone. - mikiarlo3/ai-copywriter"
     },
     {
       "id": "mwigws5gwghjzqr78a4y7b0g",
@@ -1977,10 +1991,10 @@
     },
     {
       "id": "oacrekzlnhpw169eelb88wx2",
-      "url": "https://x.com/tom_doerr/status/2090402466223296706",
-      "title": "Tom Dörr (@tom_doerr) on X",
+      "url": "https://github.com/MeisnerDan/mission-control",
+      "title": "GitHub - MeisnerDan/mission-control: Open-source task management for the agentic era. The command center for solo entrepreneurs who delegate work to AI agents.",
       "ts": "2026-08-20T21:25:14-04:00",
-      "description": "Mission Control is an open-source command center for solo entrepreneurs who delegate work to AI agents. It runs locally to preserve control and avoid vendor lock-in, enabling users to prioritize tasks, assign them to agents, and supervise their execution through a single"
+      "description": "Open-source task management for the agentic era. The command center for solo entrepreneurs who delegate work to AI agents. - MeisnerDan/mission-control"
     },
     {
       "id": "j52wfbzpuzd4bdd5gs9rx19x",
@@ -1991,38 +2005,38 @@
     },
     {
       "id": "yzym2zxychjywza06xffjmke",
-      "url": "https://x.com/tom_doerr/status/2090042557208138054",
-      "title": "Tom Dörr (@tom_doerr) on X",
+      "url": "https://github.com/ifixai-ai/iFixAi",
+      "title": "GitHub - ifixai-ai/iFixAi: Independent Auditing of AI Agents. Run by human or the agent itself, to answer the most crucial question in the AI Agent Economy. Is the agent doing what is supposed to do? With iFixAi you can have this answer in less than 120 seconds.",
       "ts": "2026-08-20T06:03:27-04:00",
-      "description": "iFixAi audits AI agents by executing 32 inspections across five pillars. It identifies mistakes and blind spots to generate an A-F reliability grade. https://t.co/symNT5L4NK"
+      "description": "Independent Auditing of AI Agents. Run by human or the agent itself, to answer the most crucial question in the AI Agent Economy. Is the agent doing what is supposed to do? With iFixAi you can have…"
     },
     {
       "id": "oih9d1kjqb1bprdpkvxnumqy",
-      "url": "https://x.com/tom_doerr/status/2089255714875126199",
-      "title": "Tom Dörr (@tom_doerr) on X",
+      "url": "https://github.com/olorehq/olore",
+      "title": "GitHub - olorehq/olore: Turn library docs into local Agent Skills",
       "ts": "2026-08-19T23:15:01-04:00",
-      "description": "Install and share technical documentation across AI coding agents using olore https://t.co/UkWJaj4rG2"
+      "description": "Turn library docs into local Agent Skills. Contribute to olorehq/olore development by creating an account on GitHub."
     },
     {
       "id": "hv4l5bvtlonep2j2uhv8joyd",
-      "url": "https://x.com/tom_doerr/status/2090062320063955006",
-      "title": "Tom Dörr (@tom_doerr) on X",
+      "url": "https://github.com/zzet/gortex",
+      "title": "GitHub - zzet/gortex: High-performance code-intelligence engine for AI agents and IDE, supports 257 languages, multi repositories, based on graph, with access via CLI, MCP Server, and API. AI coding agents teammate - expose only needed information, cutting token usage up to 50x. 100% local. Discord: https://discord.gg/39MFHu3J5d",
       "ts": "2026-08-19T23:12:47-04:00",
-      "description": "gortex indexes code into graphs for AI agents and IDEs via CLI and MCP Server https://t.co/NC6oBTNwdw"
+      "description": "High-performance code-intelligence engine for AI agents and IDE, supports 257 languages, multi repositories, based on graph, with access via CLI, MCP Server, and API. AI coding agents teammate - ex…"
     },
     {
       "id": "vlbpjgi76i9v7fofib9kc729",
-      "url": "https://x.com/tom_doerr/status/2090027405591142721",
-      "title": "Tom Dörr (@tom_doerr) on X",
+      "url": "https://github.com/komal-SkyNET/claude-skill-homeassistant",
+      "title": "GitHub - komal-SkyNET/claude-skill-homeassistant: Claude Code skill to supercharge and manage all Home Assistant workflows",
       "ts": "2026-08-19T23:06:04-04:00",
-      "description": "Automates Home Assistant configuration management, remote CLI access, and builds tablet-optimized Lovelace dashboards using Claude Code skills. https://t.co/G1MjygoshC"
+      "description": "Claude Code skill to supercharge and manage all Home Assistant workflows - komal-SkyNET/claude-skill-homeassistant"
     },
     {
       "id": "pj36t4mys3faf85mq2mqqh98",
-      "url": "https://x.com/tom_doerr/status/2090192604159742337",
-      "title": "Tom Dörr (@tom_doerr) on X",
+      "url": "https://github.com/514-labs/dnsglobe",
+      "title": "GitHub - 514-labs/dnsglobe: Global DNS propagation checker TUI — watch a DNS record propagate across 34 public resolvers worldwide, on a world map in your terminal",
       "ts": "2026-08-19T22:06:01-04:00",
-      "description": "Run a global DNS propagation check across 34 public resolvers and view the results on a world map directly within your terminal https://t.co/77GoX1jqaa"
+      "description": "Global DNS propagation checker TUI — watch a DNS record propagate across 34 public resolvers worldwide, on a world map in your terminal - 514-labs/dnsglobe"
     },
     {
       "id": "qs56s9zhonpzoljqfrihcwgn",
@@ -2047,24 +2061,24 @@
     },
     {
       "id": "fke27bph1n2914q3sgbselbg",
-      "url": "https://x.com/tom_doerr/status/2089498173257462118",
-      "title": "Tom Dörr (@tom_doerr) on X",
+      "url": "https://github.com/tkslucas/Neodisk",
+      "title": "GitHub - tkslucas/Neodisk: Read-only treemap and sunburst disk space visualizer",
       "ts": "2026-08-17T23:40:53-04:00",
-      "description": "Visualizes macOS disk space with treemaps and sunbursts. Detects duplicate files, highlights storage heatmaps, and searches directories interactively. https://t.co/axKAeu6aRx"
+      "description": "Read-only treemap and sunburst disk space visualizer - tkslucas/Neodisk"
     },
     {
       "id": "uzfavopbsst4kw26zb2j2qnr",
-      "url": "https://x.com/tom_doerr/status/2088543287623778736",
-      "title": "Tom Dörr (@tom_doerr) on X",
+      "url": "https://github.com/showlab/Code2Video",
+      "title": "GitHub - showlab/Code2Video: [ICML 2026] Video generation via code",
       "ts": "2026-08-17T23:38:04-04:00",
-      "description": "Generates educational videos from knowledge points using executable Manim code https://t.co/vk6UZJTjWf"
+      "description": "[ICML 2026] Video generation via code. Contribute to showlab/Code2Video development by creating an account on GitHub."
     },
     {
       "id": "b2o608yeljbzv6ip9g1qf4nq",
-      "url": "https://x.com/tom_doerr/status/2089172438948913462",
-      "title": "Tom Dörr (@tom_doerr) on X",
+      "url": "https://github.com/JayantDevkar/claude-code-karma",
+      "title": "GitHub - JayantDevkar/claude-code-karma: Dashboard for monitoring claude code sessions.",
       "ts": "2026-08-17T23:24:50-04:00",
-      "description": "Visualizes local Claude Code sessions to display timelines, costs, and live activity on your machine. https://t.co/MC03JYFDwJ"
+      "description": "Dashboard for monitoring claude code sessions. . Contribute to JayantDevkar/claude-code-karma development by creating an account on GitHub."
     },
     {
       "id": "neo8m62xhbczj3rbyo81yfik",
@@ -2089,10 +2103,10 @@
     },
     {
       "id": "o5b1gvpvd9aczdhnv7n220fp",
-      "url": "https://x.com/tom_doerr/status/2089143858248478851",
-      "title": "Tom Dörr (@tom_doerr) on X",
+      "url": "https://github.com/evilsocket/nyx",
+      "title": "GitHub - evilsocket/nyx: Self-contained script for cleaning forensic traces on Linux, macOS, and Windows.",
       "ts": "2026-08-17T05:13:50-04:00",
-      "description": "Nyx cleans forensic traces on Linux, macOS, and Windows, removing shell histories, system logs, temporary files, and application caches. https://t.co/POXh2CyEG8"
+      "description": "Self-contained script for cleaning forensic traces on Linux, macOS, and Windows. - evilsocket/nyx"
     },
     {
       "id": "qohajzm3emxe2gamgoxssbxs",
@@ -2110,24 +2124,24 @@
     },
     {
       "id": "mirzateqmi3ro0irnkddj0je",
-      "url": "https://x.com/tom_doerr/status/2089016599873204673",
-      "title": "Tom Dörr (@tom_doerr) on X",
+      "url": "https://github.com/taleshape-com/shaper",
+      "title": "GitHub - taleshape-com/shaper: Visualize and share your data. All in SQL. Powered by DuckDB.",
       "ts": "2026-08-16T21:53:49-04:00",
-      "description": "Build open source data dashboards with Shaper simply by writing SQL. https://t.co/C7wbAFFo42"
+      "description": "Visualize and share your data. All in SQL. Powered by DuckDB. - taleshape-com/shaper"
     },
     {
       "id": "e9zfews0jg7un3bhvy2pofww",
-      "url": "https://x.com/tom_doerr/status/2088165598874251438",
-      "title": "Tom Dörr (@tom_doerr) on X",
+      "url": "https://github.com/Opisek/luna",
+      "title": "GitHub - Opisek/luna: Self-Hosted Calendar Aggregator and Frontend",
       "ts": "2026-08-16T21:33:29-04:00",
-      "description": "Luna is a self-hosted calendar frontend and aggregator that unifies CalDav, iCal, and Google Calendar into a single web app with user management. https://t.co/vzYZ5okdoi"
+      "description": "Self-Hosted Calendar Aggregator and Frontend. Contribute to Opisek/luna development by creating an account on GitHub."
     },
     {
       "id": "sfz5g0ejyxt628su3fm2s9jf",
-      "url": "https://x.com/tom_doerr/status/2088864049559699701",
-      "title": "Tom Dörr (@tom_doerr) on X",
+      "url": "https://github.com/nilbuild/claude-run",
+      "title": "GitHub - nilbuild/claude-run: A beautiful web UI for browsing Claude Code conversation history.",
       "ts": "2026-08-16T21:32:24-04:00",
-      "description": "Claude Run launches a local web UI to view your Claude Code session history. https://t.co/oyOa6c64fI"
+      "description": "A beautiful web UI for browsing Claude Code conversation history. - nilbuild/claude-run"
     },
     {
       "id": "cjglx38z8drkaowew4hy8xcp",
@@ -2152,17 +2166,17 @@
     },
     {
       "id": "muklz9o32vrmywlapfz7vxjj",
-      "url": "https://x.com/tom_doerr/status/2089092604910551455/photo/1",
-      "title": "Tom Dörr (@tom_doerr) on X",
+      "url": "https://github.com/bytechefhq/bytechef",
+      "title": "GitHub - bytechefhq/bytechef: Open-source AI agents and workflow automation. Self-host or embed in your SaaS. Apache 2.0 alternative to n8n and Zapier.",
       "ts": "2026-08-16T19:39:07-04:00",
-      "description": "Orchestrates AI agents to automate workflows. https://t.co/hJPKVQSkei"
+      "description": "Open-source AI agents and workflow automation. Self-host or embed in your SaaS. Apache 2.0 alternative to n8n and Zapier. - bytechefhq/bytechef"
     },
     {
       "id": "tmj513l3de1y95lbq6p3bc66",
-      "url": "https://x.com/tom_doerr/status/2088363148269011366",
-      "title": "Tom Dörr (@tom_doerr) on X",
+      "url": "https://github.com/liam-hq/liam",
+      "title": "GitHub - liam-hq/liam: Automatically generates beautiful and easy-to-read ER diagrams from your database.",
       "ts": "2026-08-16T19:35:01-04:00",
-      "description": "Liam ERD generates beautiful and easy-to-read entity-relationship diagrams from your database schema. https://t.co/EpIJChhxag"
+      "description": "Automatically generates beautiful and easy-to-read ER diagrams from your database. - liam-hq/liam"
     },
     {
       "id": "ma19purg1s032rkg3l0buke1",
@@ -2180,31 +2194,31 @@
     },
     {
       "id": "tvjfetypa46qs5vhf7yg5fa7",
-      "url": "https://x.com/tom_doerr/status/2088897221819253200",
-      "title": "Tom Dörr (@tom_doerr) on X",
+      "url": "https://github.com/collabs-inc/collab-public",
+      "title": "GitHub - collabs-inc/collab-public: Collaborator is a place to create with agents.",
       "ts": "2026-08-16T13:13:13-04:00",
-      "description": "Collaborator arranges terminals, context files, and running code on an infinite canvas for agentic development. https://t.co/IYLb7WeDVw"
+      "description": "Collaborator is a place to create with agents. Contribute to collabs-inc/collab-public development by creating an account on GitHub."
     },
     {
       "id": "r317japupbkvcm2bbj3uwjkj",
-      "url": "https://x.com/tom_doerr/status/2088447694616317991",
-      "title": "Tom Dörr (@tom_doerr) on X",
+      "url": "https://github.com/OpenAutoCoder/live-swe-agent",
+      "title": "GitHub - OpenAutoCoder/live-swe-agent: Live-SWE-agent: live, runtime self-evolving software engineering agent",
       "ts": "2026-08-16T13:08:09-04:00",
-      "description": "Solves real-world software engineering issues by autonomously evolving its own capabilities at runtime. https://t.co/kHMDlZs11w"
+      "description": "Live-SWE-agent: live, runtime self-evolving software engineering agent - OpenAutoCoder/live-swe-agent"
     },
     {
       "id": "a67zkx010uumk5uopfwqd0mo",
-      "url": "https://x.com/tom_doerr/status/2088963116071612636/photo/1",
-      "title": "Tom Dörr (@tom_doerr) on X",
+      "url": "https://github.com/btw-so/btw",
+      "title": "GitHub - btw-so/btw: Open source Medium alternative- set up your personal blog in minutes.",
       "ts": "2026-08-16T13:04:18-04:00",
-      "description": "btw is an open source personal website builder and Medium alternative. It allows you to build a personal blog in minutes, available via a hosted service or self-hosting. https://t.co/aVH4Y5iqwz"
+      "description": "Open source Medium alternative- set up your personal blog in minutes. - btw-so/btw"
     },
     {
       "id": "rnzcf04of2njtguf8uedhl54",
-      "url": "https://x.com/tom_doerr/status/2088888582740000906",
-      "title": "Tom Dörr (@tom_doerr) on X",
+      "url": "https://github.com/xaspx/hermes-control-interface",
+      "title": "GitHub - xaspx/hermes-control-interface: A self-hosted web dashboard for the Hermes AI agent stack. Provides a browser-based terminal, file explorer, session overview, cron management, system metrics, and an agent status panel — all behind a single password gate.",
       "ts": "2026-08-16T12:58:48-04:00",
-      "description": "Manages agents, chat, terminals, and MCP servers for the Hermes AI stack via a self-hosted web dashboard. https://t.co/F38u6glfdd"
+      "description": "A self-hosted web dashboard for the Hermes AI agent stack. Provides a browser-based terminal, file explorer, session overview, cron management, system metrics, and an agent status panel — all behin…"
     },
     {
       "id": "e3ppq0bp5wdvfol1bkvm74xd",
@@ -2215,10 +2229,10 @@
     },
     {
       "id": "oqqfvwcecvn8e3vsm4z0cgiz",
-      "url": "https://x.com/tom_doerr/status/2088645777698509188",
-      "title": "Tom Dörr (@tom_doerr) on X",
+      "url": "https://github.com/traccar/traccar",
+      "title": "GitHub - traccar/traccar: Open source GPS tracking platform - self-hosted or managed, 200+ device protocols",
       "ts": "2026-08-16T12:10:56-04:00",
-      "description": "Supports real-time GPS tracking across more than 200 protocols and 2000 device models through a self-hosted Java backend. https://t.co/6ruXMNghiB"
+      "description": "Open source GPS tracking platform - self-hosted or managed, 200+ device protocols - traccar/traccar"
     },
     {
       "id": "fesyrgoa5ke2zxhtcpa31aep",
@@ -2250,10 +2264,10 @@
     },
     {
       "id": "zl1ia55tkxgmk20f3rkoczda",
-      "url": "https://x.com/tom_doerr/status/2088258905914646893",
-      "title": "Tom Dörr (@tom_doerr) on X",
+      "url": "https://github.com/yibie/skills-manager",
+      "title": "GitHub - yibie/skills-manager: A native macOS app to manage skills across coding agents — Claude Code, Cursor, Copilot CLI, Codex, Gemini CLI",
       "ts": "2026-08-16T07:47:48-04:00",
-      "description": "Organize library skills into reusable collections and mount them into coding agents like Cursor, Claude Code, and Gemini CLI without moving source files. https://t.co/VFBvt668uh"
+      "description": "A native macOS app to manage skills across coding agents — Claude Code, Cursor, Copilot CLI, Codex, Gemini CLI - yibie/skills-manager"
     },
     {
       "id": "rk0caofkckcpgajye3o8ane2",
@@ -2264,10 +2278,10 @@
     },
     {
       "id": "bepzwcpwrsfhkwinjergbfek",
-      "url": "https://x.com/tom_doerr/status/2088212191392497973",
-      "title": "Tom Dörr (@tom_doerr) on X",
+      "url": "https://github.com/pkolaczk/fclones",
+      "title": "GitHub - pkolaczk/fclones: Efficient Duplicate File Finder",
       "ts": "2026-08-15T22:59:33-04:00",
-      "description": "Removes duplicate files across directories while preserving one copy per group. https://t.co/V6idQPTX58"
+      "description": "Efficient Duplicate File Finder. Contribute to pkolaczk/fclones development by creating an account on GitHub."
     },
     {
       "id": "bmj49xg9y0nz8cukphb38azn",
@@ -2278,10 +2292,10 @@
     },
     {
       "id": "x1wkwdobx043t1nuo4qno026",
-      "url": "https://x.com/tom_doerr/status/2088455006345212129",
-      "title": "Tom Dörr (@tom_doerr) on X",
+      "url": "https://github.com/validatedev/BrewServicesManager",
+      "title": "GitHub - validatedev/BrewServicesManager: A macOS menu bar app for managing Homebrew services",
       "ts": "2026-08-15T22:20:01-04:00",
-      "description": "Manage Homebrew services directly from the macOS menu bar, allowing users to start, stop, and restart processes without using the terminal. https://t.co/KhcxguJPg9"
+      "description": "A macOS menu bar app for managing Homebrew services - validatedev/BrewServicesManager"
     },
     {
       "id": "g7qz6smggtpz5yggi2pf667r",
@@ -2306,10 +2320,10 @@
     },
     {
       "id": "dwhja6kqend2xju0uhd53bjd",
-      "url": "https://x.com/tom_doerr/status/2088502748186607782",
-      "title": "Tom Dörr (@tom_doerr) on X",
+      "url": "https://github.com/ykdojo/claude-code-tips",
+      "title": "GitHub - ykdojo/claude-code-tips: 45+ tips for getting the most out of Claude Code, from basics to advanced - includes a custom status line script and Claude Code running itself in a container. Also includes the dx plugin: skills for everyday dev workflows.",
       "ts": "2026-08-15T21:40:45-04:00",
-      "description": "A practical guide offering 40+ tips for enhancing Claude Code proficiency. Techniques covered include configuring status lines, managing AI context, utilizing voice input, and structuring autonomous workflows. https://t.co/RC7IjNtO6r"
+      "description": "45+ tips for getting the most out of Claude Code, from basics to advanced - includes a custom status line script and Claude Code running itself in a container. Also includes the dx plugin: skills f…"
     },
     {
       "id": "x18da88otwvbus6jzbswedjk",
@@ -2320,17 +2334,17 @@
     },
     {
       "id": "bth6hrrmvz0mwgtgvnx6dith",
-      "url": "https://x.com/tom_doerr/status/2088593268359541047",
-      "title": "Tom Dörr (@tom_doerr) on X",
+      "url": "https://github.com/parcadei/Continuous-Claude-v3",
+      "title": "GitHub - parcadei/Continuous-Claude-v3: Context management for Claude Code. Hooks maintain state via ledgers and handoffs. MCP execution without context pollution. Agent orchestration with isolated context windows.",
       "ts": "2026-08-15T21:26:54-04:00",
-      "description": "Transforms Claude Code into a continuously learning system that orchestrates agents and maintains context across sessions. https://t.co/FnykxBa0ls"
+      "description": "Context management for Claude Code. Hooks maintain state via ledgers and handoffs. MCP execution without context pollution. Agent orchestration with isolated context windows. - parcadei/Continuous-…"
     },
     {
       "id": "f4byna3z8u3wbdrqm2rpdgdx",
-      "url": "https://x.com/tom_doerr/status/2087799577533358374",
-      "title": "Tom Dörr (@tom_doerr) on X",
+      "url": "https://github.com/withoneai/cli",
+      "title": "GitHub - withoneai/cli: Every app, from the terminal. A CLI built for agents to run actions, build flows, sync data and receive webhooks.",
       "ts": "2026-08-15T21:26:08-04:00",
-      "description": "Gives your AI agent access to over 600 platforms, including Gmail and Shopify, through a unified command line interface. https://t.co/gNpasdrkqh"
+      "description": "Every app, from the terminal. A CLI built for agents to run actions, build flows, sync data and receive webhooks. - withoneai/cli"
     },
     {
       "id": "ox3qeew7tg939e21gf51bls0",
@@ -2341,10 +2355,10 @@
     },
     {
       "id": "sduq941aobttc4y5spcsl6y4",
-      "url": "https://x.com/tom_doerr/status/2088684801586860448",
-      "title": "Tom Dörr (@tom_doerr) on X",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "title": "GitHub - Graphify-Labs/graphify: Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
       "ts": "2026-08-15T21:21:33-04:00",
-      "description": "Map your entire project, including code, docs, and PDFs, into a queryable knowledge graph by typing /graphify in your AI coding assistant. https://t.co/mkwtvf8opo"
+      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing…"
     },
     {
       "id": "qetu29ol1diyszxcioh23vql",
@@ -2355,10 +2369,10 @@
     },
     {
       "id": "ns220r6bdhoo518vxip0rwu1",
-      "url": "https://x.com/tom_doerr/status/2088302888233623959",
-      "title": "Tom Dörr (@tom_doerr) on X",
+      "url": "https://github.com/GladysAssistant/Gladys",
+      "title": "GitHub - GladysAssistant/Gladys: A privacy-first, open-source home assistant",
       "ts": "2026-08-15T20:39:56-04:00",
-      "description": "Runs a local privacy-first smart home assistant that spins up in seconds with Docker. https://t.co/ZYAOi3GMV5"
+      "description": "A privacy-first, open-source home assistant. Contribute to GladysAssistant/Gladys development by creating an account on GitHub."
     },
     {
       "id": "fbxgo5lk0wg5eyzwamqiyv77",

@@ -1,6 +1,20 @@
 {
-  "fetchedAt": "2026-12-08T11:00:01.741Z",
+  "fetchedAt": "2026-12-09T02:47:51.565Z",
   "links": [
+    {
+      "id": "uaumo5o03q8b32l22pahlofa",
+      "url": "https://stitch.google.com/loop/#id=I0_1796738031528&_gfid=I0_1796738031528",
+      "title": "Home - Stitch Loop",
+      "ts": "2026-12-08T08:57:19-05:00",
+      "description": "Loop turns scattered signals into one clear priority, ships the fix, and monitors the metric."
+    },
+    {
+      "id": "zf2ladhwd9a1hci6tu4fawzw",
+      "url": "https://github.com/yeehaa123/paperstage",
+      "title": "GitHub - yeehaa123/paperstage: Presentations in layers, written as markdown",
+      "ts": "2026-12-08T08:12:26-05:00",
+      "description": "Presentations in layers, written as markdown. Contribute to yeehaa123/paperstage development by creating an account on GitHub."
+    },
     {
       "id": "j7keeluhfaq7yzuia134flts",
       "url": "https://engineering.atspotify.com/2026/9/portal-by-spotify-cut-my-claude-code-token-usage-by-90",
@@ -168,27 +182,6 @@
       "title": "Steve Yegge (@Steve_Yegge) on X",
       "ts": "2026-12-02T05:31:46-05:00",
       "description": "I’ve been working with software factories every day since I launched Gas Town on January 1st. It was arguably the first software factory in the world. I’m on my sixth factory now, having burned down the previous five. I’ve spent over half a trillion tokens. And even now there’s a lot left to figure…"
-    },
-    {
-      "id": "ttbqlaljjf9t1q928zm3t6wi",
-      "url": "https://x.com/dehumanoadeus/status/2127682154276724987?a=mxV9q9BAQXhWheJ4xv4&s=12",
-      "title": "Gabriel Santos (@DehumanoaDeus) on X",
-      "ts": "2026-12-01T22:49:01-05:00",
-      "description": "Uma empresa de pasta de dente acaba de destruir silenciosamente toda a indústria de pesquisa de mercado e ninguém está falando sobre isso. A Colgate publicou um estudo mostrando que é possível prever a intenção real de compra simplesmente pedindo aos LLMs que interpretem o papel de consumidores.…"
-    },
-    {
-      "id": "gj6an899i4vpld04evpj59p8",
-      "url": "https://x.com/Grirku/status/2127873709553975654",
-      "title": "Grirk on X: \"YOUR OPUS BILL IS 90% GREP. F*CK THAT. Every time Opus 5.5 reads a 2,400-line file to find one null check, you're paying senior-engineer rates for a ctrl+F. Split the work. Opus 5.5 = the brain. Plans, delegates, signs off. Haiku 5.5 = the dogs. Dig through the codebase, each https://t.co/QTNz4MJ5rO\" / X",
-      "ts": "2026-12-01T20:24:29-05:00",
-      "description": "YOUR OPUS BILL IS 90% GREP. F*CK THAT. Every time Opus 5.5 reads a 2,400-line file to find one null check, you’re paying senior-engineer rates for a ctrl+F. Split the work. Opus 5.5 = the brain. Plans, delegates, signs off. Haiku 5.5 = the dogs. Dig through the codebase, each in its own context…"
-    },
-    {
-      "id": "tydu9i3plzjs93kgdwubmy9z",
-      "url": "https://x.com/peter_albert_/status/2127679990468669698",
-      "title": "Peter Albert on X: \"The biggest enabler for us to ship hundreds of PRs per day per engineer and stop reading any code was to go all-in on headless e2e tests with digital twins. Unit tests mostly became useless, current agents are good enough to not get some local logic wrong. But if your tests\" / X",
-      "ts": "2026-12-01T20:11:24-05:00",
-      "description": "The biggest enabler for us to ship hundreds of PRs per day per engineer and stop reading any code was to go all-in on headless e2e tests with digital twins. Unit tests mostly became useless, current agents are good enough to not get some local logic wrong. But if your tests test only user level…"
     }
   ]
 }

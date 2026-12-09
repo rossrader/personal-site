@@ -5,9 +5,23 @@
     <link>https://rossrader.ca/links.html</link>
     <description>Links worth keeping, bookmarked as I go</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 11:08:28 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 13:57:19 GMT</lastBuildDate>
     <atom:link href="https://rossrader.ca/links.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title>Home - Stitch Loop</title>
+      <link>https://stitch.google.com/loop/#id=I0_1796738031528&amp;_gfid=I0_1796738031528</link>
+      <guid isPermaLink="false">uaumo5o03q8b32l22pahlofa</guid>
+      <pubDate>Tue, 08 Dec 2026 13:57:19 GMT</pubDate>
+      <description>Loop turns scattered signals into one clear priority, ships the fix, and monitors the metric.</description>
+    </item>
+    <item>
+      <title>GitHub - yeehaa123/paperstage: Presentations in layers, written as markdown</title>
+      <link>https://github.com/yeehaa123/paperstage</link>
+      <guid isPermaLink="false">zf2ladhwd9a1hci6tu4fawzw</guid>
+      <pubDate>Tue, 08 Dec 2026 13:12:26 GMT</pubDate>
+      <description>Presentations in layers, written as markdown. Contribute to yeehaa123/paperstage development by creating an account on GitHub.</description>
+    </item>
     <item>
       <title>Portal by Spotify cut my Claude Code token usage by 90% | Spotify Engineering</title>
       <link>https://engineering.atspotify.com/2026/9/portal-by-spotify-cut-my-claude-code-token-usage-by-90</link>
@@ -343,20 +357,6 @@
       <guid isPermaLink="false">lxplci2youhhl3ov3ug48r9z</guid>
       <pubDate>Sat, 21 Nov 2026 11:04:18 GMT</pubDate>
       <description>incompleteideas.net</description>
-    </item>
-    <item>
-      <title>Protomaps: Self-hosting map tiles has gotten cheap and easy — Bruce Röttgers</title>
-      <link>https://bruceroettgers.eu/blog/protomaps?via=dailydev</link>
-      <guid isPermaLink="false">v125rsjr64f13k42jav78sok</guid>
-      <pubDate>Sat, 21 Nov 2026 02:19:16 GMT</pubDate>
-      <description>PMTiles is a tile format which works via HTTP Range requests and can be deployed as a single file to a storage bucket.</description>
-    </item>
-    <item>
-      <title>GitHub - openfabriq/openfabriq: Your AI software factory, as code: agents that triage, implement, review and fix your GitHub repository, described in readable files and run with Claude Code on your machine or your team’s server.</title>
-      <link>https://github.com/openfabriq/openfabriq</link>
-      <guid isPermaLink="false">gsmqbxspt8rjuj3t2cld6pno</guid>
-      <pubDate>Sat, 21 Nov 2026 02:17:22 GMT</pubDate>
-      <description>Your AI software factory, as code: agents that triage, implement, review and fix your GitHub repository, described in readable files and run with Claude Code on your machine or your team&amp;#39;s serv…</description>
     </item>
   </channel>
 </rss>
