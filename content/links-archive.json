@@ -1,6 +1,27 @@
 {
-  "fetchedAt": "2026-12-09T11:00:03.466Z",
+  "fetchedAt": "2026-12-11T11:00:02.062Z",
   "links": [
+    {
+      "id": "k2on0ieun9b8psqaxb9700xx",
+      "url": "https://webmachinelearning.github.io/prompt-api/",
+      "title": "Prompt API",
+      "ts": "2026-12-10T22:46:09-05:00",
+      "description": null
+    },
+    {
+      "id": "e09nwqmbfmr9z0rp4ahfgcyk",
+      "url": "https://digitaleconomy.stanford.edu/project/loyal-agents/hcp-human-context-protocol/",
+      "title": "Human Context Protocol (HCP) - Stanford Digital Economy Lab",
+      "ts": "2026-12-10T22:45:50-05:00",
+      "description": null
+    },
+    {
+      "id": "cg4qrn2sss994m3kdfmw301o",
+      "url": "https://developer.chrome.com/docs/ai/prompt-api",
+      "title": "The Prompt API | AI in Chrome | Chrome for Developers",
+      "ts": "2026-12-10T22:45:32-05:00",
+      "description": "Discover the infinite possibilities of the Prompt API."
+    },
     {
       "id": "z18lf1l05h3lzbyra56h26qt",
       "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",

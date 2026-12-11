@@ -5,9 +5,30 @@
     <link>https://rossrader.ca/links.html</link>
     <description>Links worth keeping, bookmarked as I go</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 02:54:58 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 03:46:09 GMT</lastBuildDate>
     <atom:link href="https://rossrader.ca/links.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title>Prompt API</title>
+      <link>https://webmachinelearning.github.io/prompt-api/</link>
+      <guid isPermaLink="false">k2on0ieun9b8psqaxb9700xx</guid>
+      <pubDate>Fri, 11 Dec 2026 03:46:09 GMT</pubDate>
+      <description>webmachinelearning.github.io</description>
+    </item>
+    <item>
+      <title>Human Context Protocol (HCP) - Stanford Digital Economy Lab</title>
+      <link>https://digitaleconomy.stanford.edu/project/loyal-agents/hcp-human-context-protocol/</link>
+      <guid isPermaLink="false">e09nwqmbfmr9z0rp4ahfgcyk</guid>
+      <pubDate>Fri, 11 Dec 2026 03:45:50 GMT</pubDate>
+      <description>digitaleconomy.stanford.edu</description>
+    </item>
+    <item>
+      <title>The Prompt API | AI in Chrome | Chrome for Developers</title>
+      <link>https://developer.chrome.com/docs/ai/prompt-api</link>
+      <guid isPermaLink="false">cg4qrn2sss994m3kdfmw301o</guid>
+      <pubDate>Fri, 11 Dec 2026 03:45:32 GMT</pubDate>
+      <description>Discover the infinite possibilities of the Prompt API.</description>
+    </item>
     <item>
       <title>Unhobbling agent harnesses / claude.dev Blog</title>
       <link>https://claude.dev/blog/unhobbling-agent-harnesses/</link>
@@ -336,27 +357,6 @@
       <guid isPermaLink="false">eoj3sspeu2sleb6cyxs5fijl</guid>
       <pubDate>Sat, 21 Nov 2026 13:15:05 GMT</pubDate>
       <description>Intercept A2A delegation stalls, AG-UI state disconnects, X42/AP2 trust checks, and Pydantic AI guardrail trips in real time.</description>
-    </item>
-    <item>
-      <title>Hardening a public MCP server: two scanners, a spec change and a kill switch - DEV Community</title>
-      <link>https://dev.to/voelkan/hardening-a-public-mcp-server-two-scanners-a-spec-change-and-a-kill-switch-3fnb</link>
-      <guid isPermaLink="false">baq8s7h2kmzjqxsehn3g1qu3</guid>
-      <pubDate>Sat, 21 Nov 2026 13:10:57 GMT</pubDate>
-      <description>Earlier this month I wrote about shipping HireGPS’s remote MCP server with its own OAuth 2.1 server.…</description>
-    </item>
-    <item>
-      <title>The Bitter Lesson Ate Your AI Factory - DEV Community</title>
-      <link>https://dev.to/zmievsa/the-bitter-lesson-ate-your-ai-factory-50bh</link>
-      <guid isPermaLink="false">xnopcei0kjv5ez0o8hqn2jzf</guid>
-      <pubDate>Sat, 21 Nov 2026 11:44:35 GMT</pubDate>
-      <description>For every AI workflow we define, the next model makes it useless. What’s worse: most of us keep…</description>
-    </item>
-    <item>
-      <title>Two Ways to Win in the Post-software Era</title>
-      <link>https://every.to/thesis/two-ways-to-win-in-the-post-software-era</link>
-      <guid isPermaLink="false">up2obxy3lv0ham6zhafkcny6</guid>
-      <pubDate>Sat, 21 Nov 2026 11:39:49 GMT</pubDate>
-      <description>If you’re funding or starting an AI company in 2025, Rich Sutton’s ‘bitter lesson’ should terrify and guide you</description>
     </item>
   </channel>
 </rss>

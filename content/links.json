@@ -1,6 +1,27 @@
 {
-  "fetchedAt": "2026-12-09T11:00:03.466Z",
+  "fetchedAt": "2026-12-11T11:00:02.062Z",
   "links": [
+    {
+      "id": "k2on0ieun9b8psqaxb9700xx",
+      "url": "https://webmachinelearning.github.io/prompt-api/",
+      "title": "Prompt API",
+      "ts": "2026-12-10T22:46:09-05:00",
+      "description": null
+    },
+    {
+      "id": "e09nwqmbfmr9z0rp4ahfgcyk",
+      "url": "https://digitaleconomy.stanford.edu/project/loyal-agents/hcp-human-context-protocol/",
+      "title": "Human Context Protocol (HCP) - Stanford Digital Economy Lab",
+      "ts": "2026-12-10T22:45:50-05:00",
+      "description": null
+    },
+    {
+      "id": "cg4qrn2sss994m3kdfmw301o",
+      "url": "https://developer.chrome.com/docs/ai/prompt-api",
+      "title": "The Prompt API | AI in Chrome | Chrome for Developers",
+      "ts": "2026-12-10T22:45:32-05:00",
+      "description": "Discover the infinite possibilities of the Prompt API."
+    },
     {
       "id": "z18lf1l05h3lzbyra56h26qt",
       "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
@@ -175,20 +196,6 @@
       "title": "andrewyng/openworker",
       "ts": "2026-12-03T11:38:03-05:00",
       "description": "Contribute to andrewyng/openworker development by creating an account on GitHub."
-    },
-    {
-      "id": "bk2oz0gj9su93hqyo7mcjpsr",
-      "url": "https://kulpinski.dev/posts/my-hosting-setup/",
-      "title": "How I run 12 apps on one server, a Mac mini and a lot of agents - Piotr Kulpinski’s Blog",
-      "ts": "2026-12-02T10:42:02-05:00",
-      "description": "The whole setup behind my sites: one €59 Hetzner server, a Mac mini at home, Cloudflare in front, alerts on my phone, and AI agents doing most of the work."
-    },
-    {
-      "id": "mz3k4wifpo3wso4qno3abrig",
-      "url": "https://x.com/steve_yegge/status/2127977854944288923?a=2jF8t0ZzXegzOdf14wc&s=12",
-      "title": "Steve Yegge (@Steve_Yegge) on X",
-      "ts": "2026-12-02T05:31:46-05:00",
-      "description": "I’ve been working with software factories every day since I launched Gas Town on January 1st. It was arguably the first software factory in the world. I’m on my sixth factory now, having burned down the previous five. I’ve spent over half a trillion tokens. And even now there’s a lot left to figure…"
     }
   ]
 }
