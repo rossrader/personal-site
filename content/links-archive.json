@@ -1,6 +1,13 @@
 {
-  "fetchedAt": "2026-12-11T11:00:02.062Z",
+  "fetchedAt": "2026-12-13T11:00:02.350Z",
   "links": [
+    {
+      "id": "h59g62l0mdvlzh09ex590f7m",
+      "url": "https://adamthierer.substack.com/p/dario-amodei-is-auditioning-to-be",
+      "title": "Dario Amodei is Auditioning to be the Next Theodore Vail and Make Anthropic the New Bell System",
+      "ts": "2026-12-12T15:35:19-05:00",
+      "description": "We must stop him."
+    },
     {
       "id": "k2on0ieun9b8psqaxb9700xx",
       "url": "https://webmachinelearning.github.io/prompt-api/",

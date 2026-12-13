@@ -5,9 +5,16 @@
     <link>https://rossrader.ca/links.html</link>
     <description>Links worth keeping, bookmarked as I go</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 03:46:09 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 20:35:19 GMT</lastBuildDate>
     <atom:link href="https://rossrader.ca/links.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title>Dario Amodei is Auditioning to be the Next Theodore Vail and Make Anthropic the New Bell System</title>
+      <link>https://adamthierer.substack.com/p/dario-amodei-is-auditioning-to-be</link>
+      <guid isPermaLink="false">h59g62l0mdvlzh09ex590f7m</guid>
+      <pubDate>Sat, 12 Dec 2026 20:35:19 GMT</pubDate>
+      <description>We must stop him.</description>
+    </item>
     <item>
       <title>Prompt API</title>
       <link>https://webmachinelearning.github.io/prompt-api/</link>
@@ -350,13 +357,6 @@
       <guid isPermaLink="false">k9gerpr9uvlbr73whzuzbhvo</guid>
       <pubDate>Tue, 24 Nov 2026 11:54:23 GMT</pubDate>
       <description>How to stop pasting API keys and service account JSON into agents, and give each agent its own…</description>
-    </item>
-    <item>
-      <title>Agent Governance Interceptions: Routing A2A, AG-UI | InstaChime</title>
-      <link>https://instachime.com/blog/next-gen-agent-protocols-governance-interceptions-designing-human-in-the-loop-architecture-for-enterprise-ai</link>
-      <guid isPermaLink="false">eoj3sspeu2sleb6cyxs5fijl</guid>
-      <pubDate>Sat, 21 Nov 2026 13:15:05 GMT</pubDate>
-      <description>Intercept A2A delegation stalls, AG-UI state disconnects, X42/AP2 trust checks, and Pydantic AI guardrail trips in real time.</description>
     </item>
   </channel>
 </rss>
