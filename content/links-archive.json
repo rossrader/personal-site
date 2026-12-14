@@ -1,6 +1,13 @@
 {
-  "fetchedAt": "2026-12-13T11:00:02.350Z",
+  "fetchedAt": "2026-12-14T11:00:02.312Z",
   "links": [
+    {
+      "id": "slr5szadw6xc0kqx8ugg3pag",
+      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/amp/",
+      "title": "Why dim software factories are the way forward – MIT Technology Review",
+      "ts": "2026-12-13T08:24:12-05:00",
+      "description": "Human review can’t keep up with agents. A dim factory puts people where they matter and builds confidence in what ships."
+    },
     {
       "id": "h59g62l0mdvlzh09ex590f7m",
       "url": "https://adamthierer.substack.com/p/dario-amodei-is-auditioning-to-be",
