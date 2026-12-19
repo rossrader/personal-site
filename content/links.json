@@ -1,6 +1,13 @@
 {
-  "fetchedAt": "2026-12-14T11:00:02.312Z",
+  "fetchedAt": "2026-12-19T11:00:02.938Z",
   "links": [
+    {
+      "id": "z3xtf9uznorh77r0zwkz34ga",
+      "url": "https://x.com/eladgil/status/2133665154470683001?a=b75jRQ_du1bfzOGZA8E&s=12",
+      "title": "X",
+      "ts": "2026-12-18T22:38:57-05:00",
+      "description": null
+    },
     {
       "id": "slr5szadw6xc0kqx8ugg3pag",
       "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/amp/",
@@ -140,41 +147,6 @@
       "title": "Claude Ship - Claude Code Docs",
       "ts": "2026-12-06T10:03:55-05:00",
       "description": "Meet the Claude Ship agents for GitHub pull requests: Code Review, PR Steward, and Claude Approvals"
-    },
-    {
-      "id": "xjje816exnm6gcynm8bgyqjx",
-      "url": "https://pub.towardsai.net/autonomous-software-with-claude-code-2-860-prs-in-45-days-ef4fca89dff9",
-      "title": "Autonomous Software With Claude Code: 2,860 Prs in 45 Days | by Taylan Derinbay | Dec, 2026 | Towards AI",
-      "ts": "2026-12-05T21:05:12-05:00",
-      "description": "I wrote this post in Turkish; the English translation was done with AI help and edited by me."
-    },
-    {
-      "id": "o6ab3g5osu61q9uk4l4agd5t",
-      "url": "https://dev.to/furqank729/your-waf-is-probably-blocking-chatgpt-user-heres-a-ci-test-that-catches-it-51m7",
-      "title": "Your WAF Is Probably Blocking ChatGPT-User. Here's a CI Test That Catches It. - DEV Community",
-      "ts": "2026-12-05T20:54:52-05:00",
-      "description": "Here’s a failure that’s very common and almost never noticed: The marketing team asks “can ChatGPT…"
-    },
-    {
-      "id": "vfb6px0en4l8pfynk5kydx4s",
-      "url": "http://dthiyagu.com/blog/2026-12-05-meta-harness-who-tests-your-test-harness.html",
-      "title": "Meta Harness: Who Tests Your Test Harness? | Daniel Sam Pete Thiyagu",
-      "ts": "2026-12-05T20:18:10-05:00",
-      "description": null
-    },
-    {
-      "id": "au3fgdw0gurfqikj2g5x0qzw",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "title": "Qwen/Qwen4-35B-A3B · Hugging Face",
-      "ts": "2026-12-05T09:45:14-05:00",
-      "description": "Image-Text-to-Text model with 57B parameters. Download, explore files and run it on Hugging Face."
-    },
-    {
-      "id": "p9jasd1lvt38f47lh8zpfksf",
-      "url": "https://medium.com/addweb-engineering/ai-agents-in-ci-cd-automating-build-failure-0da09128b489",
-      "title": "AI Agents in CI/CD: Automating Build Failure Analysis | AddWeb Digital",
-      "ts": "2026-12-05T07:28:26-05:00",
-      "description": "Table of Contents"
     }
   ]
 }
