@@ -1,6 +1,27 @@
 {
-  "fetchedAt": "2026-12-19T11:00:02.938Z",
+  "fetchedAt": "2026-12-20T11:00:05.244Z",
   "links": [
+    {
+      "id": "um9n4kcqp2od69vi8fbgf275",
+      "url": "https://x.com/damkina7/status/2115794667706957858?a=VnbX0kc8DH7r0_uFtV4&s=12",
+      "title": "X",
+      "ts": "2026-12-19T22:34:18-05:00",
+      "description": null
+    },
+    {
+      "id": "meo36wc5jsu4wdiufpmiah66",
+      "url": "https://danielabaron.me/blog/assembling-my-own-evening-news-with-ai/",
+      "title": "Assembling My Own Evening News With AI",
+      "ts": "2026-12-19T13:07:35-05:00",
+      "description": "Tired of clickbait and one-sided news, I had an AI assistant read over 100 Canadian sources each day and assemble a ten-minute video of just the facts. Here’s how it works."
+    },
+    {
+      "id": "l1pi2ycunvnwom2gbnyypmnk",
+      "url": "https://medium.com/@dan.avila7/claude-code-can-now-get-skills-from-an-mcp-server-heres-how-to-use-them-0854aa81e124",
+      "title": "Claude Code can now get skills from an MCP server. Here’s how to use them",
+      "ts": "2026-12-19T08:52:28-05:00",
+      "description": "Skills over MCP is in public beta from Claude Code 2.1.331. I turned it on for aitmpl.com, and here is what it changes."
+    },
     {
       "id": "z3xtf9uznorh77r0zwkz34ga",
       "url": "https://x.com/eladgil/status/2133665154470683001?a=b75jRQ_du1bfzOGZA8E&s=12",
@@ -70,83 +91,6 @@
       "title": "Portal by Spotify cut my Claude Code token usage by 90% | Spotify Engineering",
       "ts": "2026-12-07T06:08:28-05:00",
       "description": "Most of what an AI coding agent does for me isn’t thinking. It’s I/O."
-    },
-    {
-      "id": "psv43zo5zj8r092s9gk137qh",
-      "url": "https://try.cloudflare.com/",
-      "title": "Cloudflare Quick Tunnels",
-      "ts": "2026-12-06T14:20:58-05:00",
-      "description": "Put localhost on the Internet with a free, encrypted Cloudflare Quick Tunnel. No account, DNS, or open ports required."
-    },
-    {
-      "id": "kqocchnpuqwvgskhow7actl8",
-      "url": "https://hackernoon.com/the-last-human-release-of-sqlite",
-      "title": "The Last Human Release of SQLite | HackerNoon",
-      "ts": "2026-12-06T13:27:17-05:00",
-      "description": "SQLite runs on billions of devices, and its creator Richard Hipp promised to support it until 2050. Then, AI-generated bug reports started pouring in."
-    },
-    {
-      "id": "hyaokaj5ln0xeikxwdtbf80o",
-      "url": "https://x.com/skunzu/status/2129310392597786807?a=RpVnruPh_UYhcty4MGU&s=12",
-      "title": "Skunzu (@skunzu) on X",
-      "ts": "2026-12-06T13:24:12-05:00",
-      "description": "YOU’RE PAYING SONNET RATES FOR TURNS HAIKU CAN DO. F*CK THAT. Anthropic tested it on their own BrowseComp benchmark. Haiku alone: 19.7% Haiku with Opus on call as an advisor: 41.2% 2x the score, and 85% cheaper per task than running Sonnet. Opus-level judgment on the hard calls. Haiku prices fo…"
-    },
-    {
-      "id": "k8ra6ee58ici47txi1jy61yn",
-      "url": "https://x.com/mirku21/status/2129320026658521320?a=avnBUqJp0gCpmqLaeqU&s=12",
-      "title": "mirku (@mirku21) on X",
-      "ts": "2026-12-06T13:03:53-05:00",
-      "description": "Almost nobody knows Anthropic built a live token & cost tracker for Claude Code Run Claude Fable 5.2, Mythos 5.2, or Opus 5.5 daily and one env var exposes every dollar burned, every cache miss, and how to cut spend by 70%+ Most people hit their usage limit blind, while anthropics/claude-code-mon…"
-    },
-    {
-      "id": "igmc6y4pz0abszeaybi73ik6",
-      "url": "https://x.com/thedelost/status/2129366055881764957?a=V6HE53WMlNeTsgNCtRI&s=12",
-      "title": "delost (@thedelost) on X",
-      "ts": "2026-12-06T12:49:27-05:00",
-      "description": "this is pure f*cking treasure Anthropic documented one of the most useful things in Claude Code, and almost nobody is using it. The idea: instead of spawning subagents turn by turn, Claude writes a JavaScript script that orchestrates them, and a runtime runs it in the background. Your session st…"
-    },
-    {
-      "id": "lc2x4b2mz47kifq9x3ju6myq",
-      "url": "https://x.com/arkaydeus/status/2129591946821976264?a=cUE7l7u2VFWmXH04tAM&s=12",
-      "title": "Arkaydeus 🤘 (@arkaydeus) on X",
-      "ts": "2026-12-06T12:46:58-05:00",
-      "description": "MacOS has two potentially critical weaknesses in its OpenSSH implementation which millions of people have on their machines. One of them you can fix today with two lines of config. This is caused by Anthropic and OpenAI apparently having broken or critically compromised non-quantum resistant crypt…"
-    },
-    {
-      "id": "bk5l15hmdw8rhs7qhpzanbwb",
-      "url": "https://x.com/ethan11o1/status/2129516208835682796?a=bjgM2KUTCSElTDzc6Vw&s=12",
-      "title": "Ethan (@ethan11O1) on X",
-      "ts": "2026-12-06T12:44:39-05:00",
-      "description": "Anthropic ran a pretty hilarious experiment. One Claude writes code. Another reviews it. If bugs are found, the first Claude fixes them. The result? Over 50 rounds of reviews and fixes overnight before a human finally pulled the plug. 59% of the issues flagged involved code that already existed…"
-    },
-    {
-      "id": "aborr89yievp4j0iqto6m6ww",
-      "url": "https://hackernoon.com/the-jevons-paradox-is-eating-ai-and-efficiency-will-not-save-us?source=rss",
-      "title": "The Jevons Paradox Is Eating AI and Efficiency Will Not Save Us | HackerNoon",
-      "ts": "2026-12-06T11:15:48-05:00",
-      "description": "Every 10x drop in inference cost brings a 100x explosion in demand, and what that means for infrastructure, pricing, and AI governance."
-    },
-    {
-      "id": "xp7c64m0mmsncuy7icb7h6z0",
-      "url": "https://carbon-plus-silicon.medium.com/when-product-consolidation-becomes-self-cannibalization-googles-ai-mistake-acfadf98e247",
-      "title": "When Product Consolidation Becomes Self-Cannibalization: Google’s AI Mistake | by Carbon Plus Silicon | Dec, 2026 | Medium",
-      "ts": "2026-12-06T11:02:46-05:00",
-      "description": "The existence of a new technology does not necessarily justify its integration into an existing product."
-    },
-    {
-      "id": "xrihu8xcmh2fj5cqr4q2wx5u",
-      "url": "https://www.techpolicy.press/the-6-phases-of-the-death-of-the-open-internet/",
-      "title": "The 6 Phases of the Death of the Open Internet",
-      "ts": "2026-12-06T10:09:42-05:00",
-      "description": "Michael Khoo considers what happened to the internet while we were busy clicking on cats."
-    },
-    {
-      "id": "kqfm927dolrgfgc84cely13u",
-      "url": "https://code.claude.com/docs/en/claude-ship",
-      "title": "Claude Ship - Claude Code Docs",
-      "ts": "2026-12-06T10:03:55-05:00",
-      "description": "Meet the Claude Ship agents for GitHub pull requests: Code Review, PR Steward, and Claude Approvals"
     }
   ]
 }

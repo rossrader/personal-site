@@ -1,6 +1,27 @@
 {
-  "fetchedAt": "2026-12-19T11:00:02.938Z",
+  "fetchedAt": "2026-12-20T11:00:05.244Z",
   "links": [
+    {
+      "id": "um9n4kcqp2od69vi8fbgf275",
+      "url": "https://x.com/damkina7/status/2115794667706957858?a=VnbX0kc8DH7r0_uFtV4&s=12",
+      "title": "X",
+      "ts": "2026-12-19T22:34:18-05:00",
+      "description": null
+    },
+    {
+      "id": "meo36wc5jsu4wdiufpmiah66",
+      "url": "https://danielabaron.me/blog/assembling-my-own-evening-news-with-ai/",
+      "title": "Assembling My Own Evening News With AI",
+      "ts": "2026-12-19T13:07:35-05:00",
+      "description": "Tired of clickbait and one-sided news, I had an AI assistant read over 100 Canadian sources each day and assemble a ten-minute video of just the facts. Here’s how it works."
+    },
+    {
+      "id": "l1pi2ycunvnwom2gbnyypmnk",
+      "url": "https://medium.com/@dan.avila7/claude-code-can-now-get-skills-from-an-mcp-server-heres-how-to-use-them-0854aa81e124",
+      "title": "Claude Code can now get skills from an MCP server. Here’s how to use them",
+      "ts": "2026-12-19T08:52:28-05:00",
+      "description": "Skills over MCP is in public beta from Claude Code 2.1.331. I turned it on for aitmpl.com, and here is what it changes."
+    },
     {
       "id": "z3xtf9uznorh77r0zwkz34ga",
       "url": "https://x.com/eladgil/status/2133665154470683001?a=b75jRQ_du1bfzOGZA8E&s=12",

@@ -5,9 +5,30 @@
     <link>https://rossrader.ca/links.html</link>
     <description>Links worth keeping, bookmarked as I go</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 03:38:57 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 03:34:18 GMT</lastBuildDate>
     <atom:link href="https://rossrader.ca/links.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title>X</title>
+      <link>https://x.com/damkina7/status/2115794667706957858?a=VnbX0kc8DH7r0_uFtV4&amp;s=12</link>
+      <guid isPermaLink="false">um9n4kcqp2od69vi8fbgf275</guid>
+      <pubDate>Sun, 20 Dec 2026 03:34:18 GMT</pubDate>
+      <description>x.com</description>
+    </item>
+    <item>
+      <title>Assembling My Own Evening News With AI</title>
+      <link>https://danielabaron.me/blog/assembling-my-own-evening-news-with-ai/</link>
+      <guid isPermaLink="false">meo36wc5jsu4wdiufpmiah66</guid>
+      <pubDate>Sat, 19 Dec 2026 18:07:35 GMT</pubDate>
+      <description>Tired of clickbait and one-sided news, I had an AI assistant read over 100 Canadian sources each day and assemble a ten-minute video of just the facts. Here’s how it works.</description>
+    </item>
+    <item>
+      <title>Claude Code can now get skills from an MCP server. Here’s how to use them</title>
+      <link>https://medium.com/@dan.avila7/claude-code-can-now-get-skills-from-an-mcp-server-heres-how-to-use-them-0854aa81e124</link>
+      <guid isPermaLink="false">l1pi2ycunvnwom2gbnyypmnk</guid>
+      <pubDate>Sat, 19 Dec 2026 13:52:28 GMT</pubDate>
+      <description>Skills over MCP is in public beta from Claude Code 2.1.331. I turned it on for aitmpl.com, and here is what it changes.</description>
+    </item>
     <item>
       <title>X</title>
       <link>https://x.com/eladgil/status/2133665154470683001?a=b75jRQ_du1bfzOGZA8E&amp;s=12</link>
@@ -336,27 +357,6 @@
       <guid isPermaLink="false">thy134elajzzkqtg4zi558a3</guid>
       <pubDate>Thu, 26 Nov 2026 04:13:15 GMT</pubDate>
       <description>Light LDAP implementation. Contribute to lldap/lldap development by creating an account on GitHub.</description>
-    </item>
-    <item>
-      <title>Portal by Spotify cut my Claude Code token usage by 90% | Spotify Engineering</title>
-      <link>https://engineering.atspotify.com/2026/09/portal-by-spotify-cut-my-claude-code-token-usage-by-90</link>
-      <guid isPermaLink="false">mnln0umuhw735ayg3imse1f4</guid>
-      <pubDate>Wed, 25 Nov 2026 17:44:23 GMT</pubDate>
-      <description>Most of what an AI coding agent does for me isn’t thinking. It’s I/O.</description>
-    </item>
-    <item>
-      <title>Paradev (formerly Superset) - Run an army of coding agents</title>
-      <link>https://paradev.com/</link>
-      <guid isPermaLink="false">x58jpll6ku5jdvhbwkxxmiki</guid>
-      <pubDate>Wed, 25 Nov 2026 11:05:54 GMT</pubDate>
-      <description>Paradev (formerly Superset): The open-source workspace for Claude Code, Codex, OpenCode, and any agent, locally or in the cloud. Run tasks in parallel on separate branches, and review everything in one place.</description>
-    </item>
-    <item>
-      <title>5 Security Checks Every App Needs Before It Launches | by Sakshi | Nov, 2026 | Towards AI</title>
-      <link>https://pub.towardsai.net/5-security-checks-every-app-needs-before-it-launches-c8cc2fd9fc1e</link>
-      <guid isPermaLink="false">s1yniplau29rigio78a7t1jy</guid>
-      <pubDate>Tue, 24 Nov 2026 13:00:58 GMT</pubDate>
-      <description>A working engineer’s guide to the checks that stop real attacks, mapped to the OWASP Top 10:2025, with free tools you can run today.</description>
     </item>
   </channel>
 </rss>
