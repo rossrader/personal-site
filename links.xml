@@ -5,9 +5,16 @@
     <link>https://rossrader.ca/links.html</link>
     <description>Links worth keeping, bookmarked as I go</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 03:34:18 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 02:04:14 GMT</lastBuildDate>
     <atom:link href="https://rossrader.ca/links.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title>selfActual — AI that’s built around you</title>
+      <link>https://selfactual.ai/</link>
+      <guid isPermaLink="false">i5j1cytq3bwx7fe00z1yc69y</guid>
+      <pubDate>Mon, 21 Dec 2026 02:04:14 GMT</pubDate>
+      <description>AI that grows with you, stays with you, and belongs to you. Talia for school, Imprint for work, one vault that’s yours.</description>
+    </item>
     <item>
       <title>X</title>
       <link>https://x.com/damkina7/status/2115794667706957858?a=VnbX0kc8DH7r0_uFtV4&amp;s=12</link>
@@ -350,13 +357,6 @@
       <guid isPermaLink="false">hrbv6xa17t9i2nb6wjjqld7a</guid>
       <pubDate>Thu, 26 Nov 2026 15:29:11 GMT</pubDate>
       <description>Large language models (LLMs) achieve strong performance across a wide range of tasks, but remain frozen after pretraining until subsequent updates. Many real-world applications require timely, domain-specific information, motivating the need for efficient mechanisms to incorporate new knowledge. In…</description>
-    </item>
-    <item>
-      <title>lldap/docs/install.md at main · lldap/lldap</title>
-      <link>https://github.com/lldap/lldap/blob/main/docs/install.md</link>
-      <guid isPermaLink="false">thy134elajzzkqtg4zi558a3</guid>
-      <pubDate>Thu, 26 Nov 2026 04:13:15 GMT</pubDate>
-      <description>Light LDAP implementation. Contribute to lldap/lldap development by creating an account on GitHub.</description>
     </item>
   </channel>
 </rss>
