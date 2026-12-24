@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page not found - Ross Rader</title>
+  <meta name="description" content="Nothing lives at this address any more, or it never did.">
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Public+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="header-content">
+        <h1 class="site-title">
+          <a href="/">Ross Rader<span class="cursor">_</span></a>
+        </h1>
+        <nav>
+          <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/blog.html">Blog</a></li>
+            <li><a href="/log.html">Log</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <section class="hero">
+        <p class="shell-line" aria-hidden="true" style="--n: 16"><span class="shell-ps1">~/rossrader<span class="shell-sigil">$</span></span><span class="shell-cmd">cat missing-page</span></p>
+        <h1>There's nothing here.</h1>
+        <p id="why">
+          Either the address is a little off, or the page that used to live here is gone.
+        </p>
+        <p>
+          Old links do that. Companies fold, sites get rebuilt, domains lapse, and nobody leaves a
+          forwarding address. So this is mine.
+        </p>
+        <p>
+          If you really need what used to be here, <a href="mailto:rossrader@gmail.com">ask me</a>
+          and I'll see what I remember. Otherwise the <a href="/blog.html">blog</a> and the
+          <a href="/log.html">log</a> still work.
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <section class="about-section">
+        <h3>About the Author</h3>
+        <p>
+          Hi, I'm Ross Rader. I've worked at Tucows since 1993 and currently serve as Chief Customer Experience Officer at Ting.
+          I write about AI, Internet Services, and Customer Experience Design—exploring how technology shapes the way we connect and interact online.
+        </p>
+        <div class="social-links">
+          <a href="https://www.linkedin.com/in/rader/">LinkedIn</a>
+          <a href="https://bsky.app/profile/rossrader.bsky.social">Bluesky</a>
+          <a href="mailto:rossrader@gmail.com">Email</a>
+          <a href="/feed.xml">RSS Feed</a>
+        </div>
+      </section>
+    </div>
+  </footer>
+
+  <script>
+    // Old rossrader.com short links arrive as /gone?from=508finish. Name the link
+    // when we know it. The page reads fine without this, and names are only ever
+    // shown as text.
+    (function () {
+      var from = new URLSearchParams(location.search).get('from') || '';
+      if (!/^[a-z0-9-]{1,40}(\.rossrader\.com)?$/i.test(from)) return;
+      var full = from.indexOf('.') > 0 ? from : 'rossrader.com/' + from;
+      document.getElementById('why').textContent = full + ' was one of my old short links. ' +
+        'It worked when I made it, but the page it pointed to has since shut down, moved, ' +
+        'or turned into something else entirely.';
+      var cmd = 'cat ' + from.split('.')[0];
+      document.querySelector('.shell-cmd').textContent = cmd;
+      document.querySelector('.shell-line').style.setProperty('--n', cmd.length);
+    })();
+  </script>
+</body>
+</html>
