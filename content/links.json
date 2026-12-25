@@ -1,6 +1,13 @@
 {
-  "fetchedAt": "2026-12-23T15:46:20.522Z",
+  "fetchedAt": "2026-12-25T11:00:01.564Z",
   "links": [
+    {
+      "id": "t969nehfr5d22rbslfk5bh8c",
+      "url": "https://blood-lang.org/",
+      "title": "Blood: a stupidly fast language for building anything",
+      "ts": "2026-12-24T13:36:58-05:00",
+      "description": "Memory-safe with typed effects and built-in verification. No garbage collector. Includes a native UI library."
+    },
     {
       "id": "i5j1cytq3bwx7fe00z1yc69y",
       "url": "https://selfactual.ai/",
@@ -70,27 +77,6 @@
       "title": "The Prompt API | AI in Chrome | Chrome for Developers",
       "ts": "2026-12-10T22:45:32-05:00",
       "description": "Discover the infinite possibilities of the Prompt API."
-    },
-    {
-      "id": "z18lf1l05h3lzbyra56h26qt",
-      "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
-      "title": "Unhobbling agent harnesses / claude.dev Blog",
-      "ts": "2026-12-08T21:54:58-05:00",
-      "description": "Common anti-patterns to avoid."
-    },
-    {
-      "id": "uaumo5o03q8b32l22pahlofa",
-      "url": "https://stitch.google.com/loop/#id=I0_1796738031528&_gfid=I0_1796738031528",
-      "title": "Home - Stitch Loop",
-      "ts": "2026-12-08T08:57:19-05:00",
-      "description": "Loop turns scattered signals into one clear priority, ships the fix, and monitors the metric."
-    },
-    {
-      "id": "zf2ladhwd9a1hci6tu4fawzw",
-      "url": "https://github.com/yeehaa123/paperstage",
-      "title": "GitHub - yeehaa123/paperstage: Presentations in layers, written as markdown",
-      "ts": "2026-12-08T08:12:26-05:00",
-      "description": "Presentations in layers, written as markdown. Contribute to yeehaa123/paperstage development by creating an account on GitHub."
     }
   ]
 }

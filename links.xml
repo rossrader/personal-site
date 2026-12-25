@@ -5,9 +5,16 @@
     <link>https://rossrader.ca/links.html</link>
     <description>Links worth keeping, bookmarked as I go</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 02:04:14 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 18:36:58 GMT</lastBuildDate>
     <atom:link href="https://rossrader.ca/links.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title>Blood: a stupidly fast language for building anything</title>
+      <link>https://blood-lang.org/</link>
+      <guid isPermaLink="false">t969nehfr5d22rbslfk5bh8c</guid>
+      <pubDate>Thu, 24 Dec 2026 18:36:58 GMT</pubDate>
+      <description>Memory-safe with typed effects and built-in verification. No garbage collector. Includes a native UI library.</description>
+    </item>
     <item>
       <title>selfActual — AI that’s built around you</title>
       <link>https://selfactual.ai/</link>
@@ -350,13 +357,6 @@
       <guid isPermaLink="false">fvbc8gzsuuldfxwe8xh4ocox</guid>
       <pubDate>Thu, 26 Nov 2026 23:34:10 GMT</pubDate>
       <description>A permission-based MCP host app to give your Mac’s local tools and MCPs to any cloud agent. - viticci/MacRemote</description>
-    </item>
-    <item>
-      <title>MeMo: Memory as a Model</title>
-      <link>https://arxiv.org/abs/2605.15156</link>
-      <guid isPermaLink="false">hrbv6xa17t9i2nb6wjjqld7a</guid>
-      <pubDate>Thu, 26 Nov 2026 15:29:11 GMT</pubDate>
-      <description>Large language models (LLMs) achieve strong performance across a wide range of tasks, but remain frozen after pretraining until subsequent updates. Many real-world applications require timely, domain-specific information, motivating the need for efficient mechanisms to incorporate new knowledge. In…</description>
     </item>
   </channel>
 </rss>

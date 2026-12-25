@@ -1,6 +1,13 @@
 {
-  "fetchedAt": "2026-12-23T15:46:20.522Z",
+  "fetchedAt": "2026-12-25T11:00:01.564Z",
   "links": [
+    {
+      "id": "t969nehfr5d22rbslfk5bh8c",
+      "url": "https://blood-lang.org/",
+      "title": "Blood: a stupidly fast language for building anything",
+      "ts": "2026-12-24T13:36:58-05:00",
+      "description": "Memory-safe with typed effects and built-in verification. No garbage collector. Includes a native UI library."
+    },
     {
       "id": "i5j1cytq3bwx7fe00z1yc69y",
       "url": "https://selfactual.ai/",
